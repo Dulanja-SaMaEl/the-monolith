@@ -314,7 +314,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
                           <div>
                             <div className="flex flex-wrap items-center gap-2 mb-2">
-                              <span className="px-2.5 py-0.5 rounded-full border border-black bg-[#F7F5EF] text-[10px] font-mono font-bold uppercase text-black">
+                              <span className="px-2.5 py-0.5 rounded-full border border-black bg-[#D9DADC] text-[10px] font-mono font-bold uppercase text-black">
                                 {BILLING_TYPE_LABEL[plan.billing_type]}
                               </span>
                               <span className={`px-2.5 py-0.5 rounded-full border text-[10px] font-mono font-bold uppercase ${dueStatus.cls}`}>
@@ -334,7 +334,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                               className={`px-4 py-2.5 rounded-xl border text-left sm:text-right shrink-0 space-y-1.5 ${
                                 dueStatus.urgent
                                   ? 'bg-amber-50 border-amber-300 text-amber-950'
-                                  : 'bg-[#F7F5EF] border-median-taupe/25 text-black'
+                                  : 'bg-[#D9DADC] border-median-taupe/25 text-black'
                               }`}
                             >
                               <div>
@@ -361,7 +361,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                         </div>
 
                         {/* Financial Breakdown Grid */}
-                        <div className="p-4 sm:p-5 rounded-2xl bg-[#F7F5EF] border border-median-taupe/15 space-y-4">
+                        <div className="p-4 sm:p-5 rounded-2xl bg-[#D9DADC] border border-median-taupe/15 space-y-4">
                           <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-mono">
                             <div>
                               <span className="text-[10px] uppercase text-median-taupe block mb-0.5">
@@ -463,7 +463,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                                 return (
                                   <div
                                     key={rec.id}
-                                    className="p-3.5 sm:p-4 bg-white hover:bg-[#F7F5EF]/60 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono"
+                                    className="p-3.5 sm:p-4 bg-white hover:bg-[#D9DADC]/60 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono"
                                   >
                                     <div className="space-y-1">
                                       <div className="flex flex-wrap items-center gap-2">
@@ -474,7 +474,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                                           {rec.currency || 'LKR'} {Number(rec.amount || 0).toLocaleString()}
                                         </strong>
                                         <span className="text-black font-semibold">{rec.payment_date}</span>
-                                        <span className="px-2 py-0.5 rounded-full bg-[#F7F5EF] border border-median-taupe/20 text-[10px] text-median-taupe">
+                                        <span className="px-2 py-0.5 rounded-full bg-[#D9DADC] border border-median-taupe/20 text-[10px] text-median-taupe">
                                           {rec.payment_method}
                                         </span>
                                       </div>
@@ -530,7 +530,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                                   key={inv.id}
                                   type="button"
                                   onClick={() => onViewInvoice(inv)}
-                                  className="px-3 py-1.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] hover:border-black text-xs font-mono flex items-center gap-2 transition-colors"
+                                  className="px-3 py-1.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] hover:border-black text-xs font-mono flex items-center gap-2 transition-colors"
                                 >
                                   <span className="font-bold text-black">{inv.document_number}</span>
                                   <span className="text-median-taupe">
@@ -594,7 +594,7 @@ export const ClientPaymentsTab: React.FC<ClientPaymentsTabProps> = ({
                         <span className="text-[10px] font-mono font-bold uppercase text-median-taupe">
                           {doc.document_number}
                         </span>
-                        <span className="px-2 py-0.5 rounded-full bg-[#F7F5EF] border border-median-taupe/25 text-[9px] font-mono uppercase font-bold text-median-taupe">
+                        <span className="px-2 py-0.5 rounded-full bg-[#D9DADC] border border-median-taupe/25 text-[9px] font-mono uppercase font-bold text-median-taupe">
                           Separate Charge
                         </span>
                       </div>

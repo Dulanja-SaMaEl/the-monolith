@@ -100,17 +100,17 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
 
   return (
     <div
-      className={`fixed inset-0 z-[9990] bg-[#1C2419] text-[#F7F5EF] flex flex-col justify-between p-6 sm:p-8 md:p-16 transition-transform duration-600 ease-[cubic-bezier(0.85,0,0.15,1)] will-change-transform select-none ${
+      className={`fixed inset-0 z-[9990] bg-[#2B2D31] text-[#D9DADC] flex flex-col justify-between p-6 sm:p-8 md:p-16 transition-transform duration-600 ease-[cubic-bezier(0.85,0,0.15,1)] will-change-transform select-none ${
         isExiting ? '-translate-y-full' : 'translate-y-0'
       }`}
       style={{ backfaceVisibility: 'hidden', transitionDuration: '600ms' }}
     >
       {/* Background Architectural Grid Lines */}
-      <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-16 overflow-hidden opacity-25">
+      <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-16 overflow-hidden opacity-20">
         {[...Array(9)].map((_, i) => (
           <div
             key={i}
-            className={`w-[1px] h-full bg-[#9CAF88]/50 ${
+            className={`w-[1px] h-full bg-[#D9DADC]/40 ${
               i % 2 === 0 ? 'opacity-80' : 'opacity-40'
             }`}
           />
@@ -118,17 +118,17 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
       </div>
 
       {/* Top Header */}
-      <div className="relative z-10 flex justify-between items-center text-xs tracking-widest font-semibold text-[#F7F5EF]/80">
+      <div className="relative z-10 flex justify-between items-center text-xs tracking-widest font-semibold text-[#D9DADC]/80">
         <div className="flex items-center gap-3">
-          <span className="w-2 h-2 rounded-full bg-[#E8412C] animate-ping" />
-          <span>MONOLITH <span className="text-[#9CAF88]">LK</span></span>
+          <span className="w-2 h-2 rounded-full bg-[#FFC93C] animate-ping" />
+          <span>MONOLITH <span className="text-[#FFC93C]">LK</span></span>
         </div>
-        <div className="hidden sm:block text-[#9CAF88]">HAUTE EDITORIAL ENGINEERING</div>
+        <div className="hidden sm:block text-[#FFC93C]">HAUTE EDITORIAL ENGINEERING</div>
         <div>2024–2026 EDITION</div>
       </div>
 
       {/* Center Big Rolling Numbers */}
-      <div className="relative z-10 flex items-baseline justify-center font-oswald text-7xl sm:text-9xl md:text-[14rem] leading-none tracking-tight tabular-nums text-[#F7F5EF]">
+      <div className="relative z-10 flex items-baseline justify-center font-oswald text-7xl sm:text-9xl md:text-[14rem] leading-none tracking-tight tabular-nums text-[#D9DADC]">
         <div className="relative h-[1em] overflow-hidden inline-flex">
           <span>{d1}</span>
         </div>
@@ -138,19 +138,19 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
         <div className="relative h-[1em] overflow-hidden inline-flex">
           <span>{d3}</span>
         </div>
-        <span className="text-3xl sm:text-5xl md:text-7xl font-light ml-2 text-[#E8412C]">
+        <span className="text-3xl sm:text-5xl md:text-7xl font-light ml-2 text-[#FFC93C]">
           %
         </span>
       </div>
 
       {/* Bottom Status Bar (Pure GPU scaleX bar instead of width layout reflow!) */}
-      <div className="relative z-10 flex flex-col sm:flex-row justify-between items-center text-xs tracking-wider text-[#F7F5EF]/80 gap-3 border-t border-[#9CAF88]/30 pt-4">
+      <div className="relative z-10 flex flex-col sm:flex-row justify-between items-center text-xs tracking-wider text-[#D9DADC]/80 gap-3 border-t border-[#FFC93C]/30 pt-4">
         <div>
           <span>SOFTWARE ENGINEERING &amp; DIGITAL SYSTEMS</span>
         </div>
-        <div className="w-48 bg-[#9CAF88]/25 h-1 rounded-full overflow-hidden">
+        <div className="w-48 bg-[#D9DADC]/20 h-1 rounded-full overflow-hidden">
           <div
-            className="bg-[#E8412C] h-full w-full origin-left will-change-transform"
+            className="bg-[#FFC93C] h-full w-full origin-left will-change-transform"
             style={{ transform: `scaleX(${percent / 100})` }}
           />
         </div>

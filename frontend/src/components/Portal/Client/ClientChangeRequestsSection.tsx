@@ -155,7 +155,7 @@ export const ClientChangeRequestsSection: React.FC<ClientChangeRequestsSectionPr
           onClick={() => setShowForm((s) => !s)}
           className={`px-3.5 py-1.5 rounded-xl text-[11px] font-mono font-bold uppercase tracking-wider transition-colors ${
             showForm
-              ? 'border border-median-taupe/40 bg-[#F7F5EF] text-black'
+              ? 'border border-median-taupe/40 bg-[#D9DADC] text-black'
               : 'bg-black text-white hover:bg-median-taupe'
           }`}
         >
@@ -173,7 +173,7 @@ export const ClientChangeRequestsSection: React.FC<ClientChangeRequestsSectionPr
       {showForm && (
         <form
           onSubmit={handleSubmit}
-          className="p-4 sm:p-5 rounded-2xl bg-[#F7F5EF] border border-median-taupe/30 space-y-3.5 text-xs font-mono"
+          className="p-4 sm:p-5 rounded-2xl bg-[#D9DADC] border border-median-taupe/30 space-y-3.5 text-xs font-mono"
         >
           <div>
             <span className="text-[10px] uppercase tracking-widest text-median-taupe font-bold block">
@@ -258,7 +258,7 @@ export const ClientChangeRequestsSection: React.FC<ClientChangeRequestsSectionPr
                 className={`p-4 sm:p-5 rounded-2xl border transition-all space-y-3.5 ${
                   isQuoted
                     ? 'bg-white border-black shadow-md'
-                    : 'bg-[#F7F5EF] border-median-taupe/20'
+                    : 'bg-[#D9DADC] border-median-taupe/20'
                 }`}
               >
                 {/* Title & Status */}
@@ -284,7 +284,7 @@ export const ClientChangeRequestsSection: React.FC<ClientChangeRequestsSectionPr
 
                 {/* Transparent Impact Summary (Shown once Admin quotes it) */}
                 {cr.status !== 'requested' && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-3.5 rounded-xl bg-[#F7F5EF] border border-median-taupe/20 text-xs font-mono">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-3.5 rounded-xl bg-[#D9DADC] border border-median-taupe/20 text-xs font-mono">
                     <div>
                       <span className="text-[10px] uppercase tracking-wider text-median-taupe block">
                         Cost Impact

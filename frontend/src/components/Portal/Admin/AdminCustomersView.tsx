@@ -155,7 +155,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
           actionOpen={showCreateForm}
           onActionToggle={() => setShowCreateForm((s) => !s)}
           extraControls={
-            <div className="flex items-center gap-1 bg-[#F7F5EF] p-1 rounded-xl border border-median-taupe/20 text-[11px] font-mono">
+            <div className="flex items-center gap-1 bg-[#D9DADC] p-1 rounded-xl border border-median-taupe/20 text-[11px] font-mono">
               {(['all', 'active', 'blocked'] as const).map((st) => (
                 <button
                   key={st}
@@ -199,7 +199,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                   value={company}
                   onChange={(e) => setCompany(e.target.value)}
                   placeholder="e.g. Menu Pvt Ltd"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
               <div>
@@ -210,7 +210,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder="e.g. Prasad Sandaruwan"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
               <div>
@@ -221,7 +221,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="client@company.lk"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
               <div>
@@ -231,7 +231,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+94 76 123 4567"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
               <div>
@@ -241,7 +241,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
               <div className="flex items-end">
@@ -312,7 +312,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                     {/* Informative Mini Telemetry + Clean Actions */}
                     <div className="flex flex-wrap items-center gap-2 shrink-0">
                       <div className="flex flex-wrap items-center gap-1.5 text-[10px] font-mono mr-1">
-                        <span className="px-2.5 py-1 rounded-lg bg-[#F7F5EF] border border-median-taupe/20 text-black font-semibold">
+                        <span className="px-2.5 py-1 rounded-lg bg-[#D9DADC] border border-median-taupe/20 text-black font-semibold">
                           {clientProjects.length} Project{clientProjects.length === 1 ? '' : 's'}
                         </span>
                         {totalPaid > 0 && (
@@ -357,7 +357,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
 
                   {/* On-Demand Security Drawer (Password Reset & Block) */}
                   {securityOpenId === c.id && (
-                    <div className="pt-3 border-t border-median-taupe/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono bg-[#F7F5EF] -mx-4 sm:-mx-5 -mb-4 sm:-mb-5 p-4 rounded-b-2xl">
+                    <div className="pt-3 border-t border-median-taupe/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono bg-[#D9DADC] -mx-4 sm:-mx-5 -mb-4 sm:-mb-5 p-4 rounded-b-2xl">
                       <div className="flex flex-wrap items-center gap-2 flex-1">
                         <input
                           type="password"
@@ -400,14 +400,14 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                         value={editingCustomer.full_name}
                         onChange={(e) => setEditingCustomer({ ...editingCustomer, full_name: e.target.value })}
                         placeholder="Contact Name"
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                       <input
                         type="text"
                         value={editingCustomer.company_name || ''}
                         onChange={(e) => setEditingCustomer({ ...editingCustomer, company_name: e.target.value })}
                         placeholder="Company Name"
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                       <div className="flex gap-2">
                         <input
@@ -415,7 +415,7 @@ export const AdminCustomersView: React.FC<AdminCustomersViewProps> = ({
                           value={editingCustomer.phone || ''}
                           onChange={(e) => setEditingCustomer({ ...editingCustomer, phone: e.target.value })}
                           placeholder="Phone"
-                          className="flex-1 px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black min-w-0"
+                          className="flex-1 px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black min-w-0"
                         />
                         <button
                           type="submit"

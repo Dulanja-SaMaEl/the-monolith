@@ -263,13 +263,13 @@ router.get('/:id/download', requireAuth, async (req: AuthenticatedRequest, res: 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: 'Inter Tight', sans-serif; padding: 40px; background: #F7F5EF; color: #1C2419; line-height: 1.6; }
-    .card { max-width: 820px; margin: 0 auto; background: #fff; padding: 48px; border-radius: 16px; border: 1px solid rgba(156, 175, 136, 0.45); }
-    h1 { font-family: 'Oswald', sans-serif; margin: 0 0 10px; font-size: 28px; text-transform: uppercase; letter-spacing: 0.04em; color: #1C2419; }
+    body { font-family: 'Inter Tight', sans-serif; padding: 40px; background: #D9DADC; color: #2B2D31; line-height: 1.6; }
+    .card { max-width: 820px; margin: 0 auto; background: #fff; padding: 48px; border-radius: 16px; border: 1px solid rgba(43, 45, 49, 0.22); }
+    h1 { font-family: 'Oswald', sans-serif; margin: 0 0 10px; font-size: 28px; text-transform: uppercase; letter-spacing: 0.04em; color: #2B2D31; }
     table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 14px; }
-    th, td { padding: 14px 12px; border-bottom: 1px solid rgba(156, 175, 136, 0.3); text-align: left; }
-    th { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 0.08em; color: #1C2419; background: rgba(156, 175, 136, 0.25); font-size: 13px; }
-    .total { font-family: 'Oswald', sans-serif; text-align: right; font-size: 22px; font-weight: 700; margin-top: 24px; color: #E8412C; text-transform: uppercase; }
+    th, td { padding: 14px 12px; border-bottom: 1px solid rgba(43, 45, 49, 0.16); text-align: left; }
+    th { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 0.08em; color: #2B2D31; background: rgba(255, 201, 60, 0.28); font-size: 13px; }
+    .total { font-family: 'Oswald', sans-serif; text-align: right; font-size: 22px; font-weight: 700; margin-top: 24px; color: #2B2D31; text-transform: uppercase; }
     @media print { body { background: #fff; padding: 0; } .card { border: none; padding: 20px; } }
   </style>
 </head>

@@ -41,7 +41,7 @@ export const PortalLogin: React.FC<PortalLoginProps> = ({ navigate }) => {
   };
 
   return (
-    <div className="min-h-screen bg-[#F7F5EF] text-black relative flex flex-col justify-between pt-20 sm:pt-24 pb-12 px-4 sm:px-8 md:px-12 selection:bg-median-taupe selection:text-white">
+    <div className="min-h-screen bg-[#D9DADC] text-black relative flex flex-col justify-between pt-20 sm:pt-24 pb-12 px-4 sm:px-8 md:px-12 selection:bg-median-taupe selection:text-white">
       {/* Background Grid Lines */}
       <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-16 overflow-hidden opacity-10">
         {[...Array(7)].map((_, i) => (
@@ -105,7 +105,7 @@ export const PortalLogin: React.FC<PortalLoginProps> = ({ navigate }) => {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="admin@monolith.lk or client@shadowtopup.com"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-black text-sm focus:outline-none focus:border-black transition-colors"
+                  className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-black text-sm focus:outline-none focus:border-black transition-colors"
                 />
               </div>
 
@@ -122,7 +122,7 @@ export const PortalLogin: React.FC<PortalLoginProps> = ({ navigate }) => {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••••••"
-                  className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-black text-sm focus:outline-none focus:border-black transition-colors"
+                  className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-black text-sm focus:outline-none focus:border-black transition-colors"
                 />
               </div>
 

@@ -7,14 +7,14 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ navigate }) => {
   return (
-    <footer className="bg-[#1C2419] text-[#F7F5EF] border-t border-[#9CAF88]/30 pt-20 pb-12 overflow-hidden">
+    <footer className="bg-[#2B2D31] text-[#D9DADC] border-t border-[#FFC93C]/35 pt-20 pb-12 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
         {/* Main Footer Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-[#9CAF88]/20">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-[#D9DADC]/15">
           {/* Visit Us Column (8 cols) */}
           <div className="md:col-span-7 lg:col-span-8">
             <ScrollReveal variant="badge-drop" delay={0}>
-              <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-[#9CAF88]/60 bg-[#9CAF88]/15 text-[#9CAF88] text-xs font-bold tracking-widest uppercase mb-8">
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-[#FFC93C]/65 bg-[#FFC93C]/15 text-[#FFC93C] text-xs font-bold tracking-widest uppercase mb-8">
                 Visit Us
               </div>
             </ScrollReveal>
@@ -22,10 +22,10 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
               <ScrollReveal variant="card-flip-left" delay={100}>
                 <div className="space-y-2">
-                  <span className="font-oswald text-lg font-semibold text-[#F7F5EF] uppercase block border-b border-[#9CAF88]/50 pb-1 w-fit">
+                  <span className="font-oswald text-lg font-semibold text-[#D9DADC] uppercase block border-b border-[#FFC93C]/50 pb-1 w-fit">
                     Kurunegala
                   </span>
-                  <p className="text-xs text-[#F7F5EF]/75 leading-relaxed font-normal">
+                  <p className="text-xs text-[#D9DADC]/75 leading-relaxed font-normal">
                     Central Architecture Labs
                     <br />
                     Kurunegala, Sri Lanka
@@ -35,10 +35,10 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
 
               <ScrollReveal variant="card-lift" delay={200}>
                 <div className="space-y-2">
-                  <span className="font-oswald text-lg font-semibold text-[#F7F5EF] uppercase block border-b border-[#9CAF88]/50 pb-1 w-fit">
+                  <span className="font-oswald text-lg font-semibold text-[#D9DADC] uppercase block border-b border-[#FFC93C]/50 pb-1 w-fit">
                     Giriulla
                   </span>
-                  <p className="text-xs text-[#F7F5EF]/75 leading-relaxed font-normal">
+                  <p className="text-xs text-[#D9DADC]/75 leading-relaxed font-normal">
                     Engineering &amp; Systems Hub
                     <br />
                     Giriulla, Sri Lanka
@@ -48,10 +48,10 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
 
               <ScrollReveal variant="card-flip-right" delay={300}>
                 <div className="space-y-2">
-                  <span className="font-oswald text-lg font-semibold text-[#F7F5EF] uppercase block border-b border-[#9CAF88]/50 pb-1 w-fit">
+                  <span className="font-oswald text-lg font-semibold text-[#D9DADC] uppercase block border-b border-[#FFC93C]/50 pb-1 w-fit">
                     Colombo
                   </span>
-                  <p className="text-xs text-[#F7F5EF]/75 leading-relaxed font-normal">
+                  <p className="text-xs text-[#D9DADC]/75 leading-relaxed font-normal">
                     148 Galle Road, Suite 5B
                     <br />
                     Colombo 03, Sri Lanka
@@ -64,7 +64,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
           {/* Stay in Touch Column (4 cols) */}
           <div className="md:col-span-5 lg:col-span-4 flex flex-col justify-start">
             <ScrollReveal variant="badge-drop" delay={150}>
-              <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-[#E8412C]/70 bg-[#E8412C]/15 text-[#F7F5EF] text-xs font-bold tracking-widest uppercase mb-8 w-fit">
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-[#FFC93C]/65 bg-[#FFC93C]/15 text-[#FFC93C] text-xs font-bold tracking-widest uppercase mb-8 w-fit">
                 Stay in Touch
               </div>
             </ScrollReveal>
@@ -74,7 +74,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
                 <div>
                   <a
                     href="tel:+94765917189"
-                    className="font-oswald text-2xl font-semibold text-[#F7F5EF] hover:text-[#9CAF88] transition-colors block border-b border-[#9CAF88]/40 pb-1 w-fit"
+                    className="font-oswald text-2xl font-semibold text-[#D9DADC] hover:text-[#FFC93C] transition-colors block border-b border-[#FFC93C]/40 pb-1 w-fit"
                   >
                     +94 76 591 7189
                   </a>
@@ -84,23 +84,23 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
                 <div>
                   <a
                     href="mailto:contact@monolith.lk"
-                    className="font-oswald text-2xl font-semibold text-[#F7F5EF] hover:text-[#9CAF88] transition-colors block border-b border-[#9CAF88]/40 pb-1 w-fit"
+                    className="font-oswald text-2xl font-semibold text-[#D9DADC] hover:text-[#FFC93C] transition-colors block border-b border-[#FFC93C]/40 pb-1 w-fit"
                   >
                     contact@monolith.lk
                   </a>
                 </div>
               </ScrollReveal>
               <ScrollReveal variant="blur-focus" delay={420}>
-                <div className="pt-2 flex items-center gap-4 text-xs font-semibold text-[#F7F5EF]/80">
-                  <a href="https://twitter.com" target="_blank" rel="noreferrer" className="hover:text-[#E8412C]">
+                <div className="pt-2 flex items-center gap-4 text-xs font-semibold text-[#D9DADC]/80">
+                  <a href="https://twitter.com" target="_blank" rel="noreferrer" className="hover:text-[#FFC93C]">
                     Twitter / X
                   </a>
-                  <span className="text-[#E8412C]">•</span>
-                  <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-[#E8412C]">
+                  <span className="text-[#FFC93C]">•</span>
+                  <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-[#FFC93C]">
                     LinkedIn
                   </a>
-                  <span className="text-[#E8412C]">•</span>
-                  <a href="https://dribbble.com" target="_blank" rel="noreferrer" className="hover:text-[#E8412C]">
+                  <span className="text-[#FFC93C]">•</span>
+                  <a href="https://dribbble.com" target="_blank" rel="noreferrer" className="hover:text-[#FFC93C]">
                     Dribbble
                   </a>
                 </div>
@@ -111,7 +111,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
 
         {/* Bottom Copyright & Legal Links */}
         <ScrollReveal variant="fade-up" delay={200} duration={650}>
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-[#F7F5EF]/70 gap-4 text-center sm:text-left">
+          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-[#D9DADC]/70 gap-4 text-center sm:text-left">
             <p>
               © 2026 Monolith LK. Contemporary architectural design & digital engineering.
             </p>

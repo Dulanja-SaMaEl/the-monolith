@@ -84,54 +84,54 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
   };
 
   return (
-    <div className="relative overflow-hidden bg-[#F7F5EF]">
+    <div className="relative overflow-hidden bg-[#D9DADC]">
       {/* Background Architectural Grid Lines */}
-      <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-12 max-w-7xl mx-auto overflow-hidden opacity-20">
+      <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-12 max-w-7xl mx-auto overflow-hidden opacity-15">
         {[...Array(6)].map((_, i) => (
-          <div key={i} className="w-[1px] h-full bg-[#9CAF88]" />
+          <div key={i} className="w-[1px] h-full bg-[#2B2D31]" />
         ))}
       </div>
 
       {/* ================= HERO SECTION ================= */}
       <section id="hero" className="relative min-h-[88svh] sm:min-h-[92vh] flex flex-col justify-center items-center text-center px-4 sm:px-6 pt-28 sm:pt-32 pb-16 sm:pb-20">
         <ScrollReveal variant="scale-up" duration={680} once className="relative max-w-5xl w-full mx-auto">
-          {/* Outer framing box with Sage (#9CAF88) & Vermilion (#E8412C) accents */}
-          <div className="relative py-10 sm:py-14 md:py-20 px-4 sm:px-12 border border-[#9CAF88]/55 rounded-2xl bg-white/90 shadow-[0_24px_60px_rgba(28,36,25,0.06)]">
-            {/* 4 Corner Geometric Square Accents in Muted Sage (#9CAF88) */}
-            <span className="absolute -top-2.5 -left-2.5 w-5 h-5 border-2 border-[#1C2419] bg-[#9CAF88] shadow-sm" />
-            <span className="absolute -top-2.5 -right-2.5 w-5 h-5 border-2 border-[#1C2419] bg-[#9CAF88] shadow-sm" />
-            <span className="absolute -bottom-2.5 -left-2.5 w-5 h-5 border-2 border-[#1C2419] bg-[#9CAF88] shadow-sm" />
-            <span className="absolute -bottom-2.5 -right-2.5 w-5 h-5 border-2 border-[#1C2419] bg-[#9CAF88] shadow-sm" />
+          {/* Outer framing box with Signal Gold (#FFC93C) corner markers */}
+          <div className="relative py-10 sm:py-14 md:py-20 px-4 sm:px-12 border border-[#2B2D31]/20 rounded-2xl bg-white/95 shadow-[0_24px_60px_rgba(43,45,49,0.09)]">
+            {/* 4 Corner Geometric Square Accents in Signal Gold (#FFC93C) */}
+            <span className="absolute -top-2.5 -left-2.5 w-5 h-5 border-2 border-[#2B2D31] bg-[#FFC93C] shadow-sm" />
+            <span className="absolute -top-2.5 -right-2.5 w-5 h-5 border-2 border-[#2B2D31] bg-[#FFC93C] shadow-sm" />
+            <span className="absolute -bottom-2.5 -left-2.5 w-5 h-5 border-2 border-[#2B2D31] bg-[#FFC93C] shadow-sm" />
+            <span className="absolute -bottom-2.5 -right-2.5 w-5 h-5 border-2 border-[#2B2D31] bg-[#FFC93C] shadow-sm" />
 
-            {/* Subtle Sage Pill with Vermilion Signal Dot */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#9CAF88]/25 border border-[#9CAF88]/60 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#1C2419] mb-6">
-              <span className="w-2 h-2 rounded-full bg-[#E8412C]" />
+            {/* Subtle Signal Gold Top Pill */}
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFC93C]/35 border border-[#2B2D31]/20 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#2B2D31] mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#2B2D31]" />
               <span>Monolith LK · Software &amp; Digital Architecture</span>
             </div>
 
             {/* Massive Typographic Headline with Split-Mask Line Revelations */}
-            <h1 className="font-oswald text-[2.75rem] sm:text-7xl md:text-9xl font-bold uppercase tracking-tight text-[#1C2419] leading-[0.92] select-none">
+            <h1 className="font-oswald text-[2.75rem] sm:text-7xl md:text-9xl font-bold uppercase tracking-tight text-[#2B2D31] leading-[0.92] select-none">
               <ScrollReveal variant="split-mask" delay={80} duration={700} once>
-                <span className="block hover:text-[#5A6E4D] transition-colors duration-300">The digital</span>
+                <span className="block hover:text-[#555961] transition-colors duration-300">The digital</span>
               </ScrollReveal>
               <ScrollReveal variant="split-mask" delay={170} duration={700} once>
-                <span className="inline-block px-3 sm:px-5 rounded-xl bg-[#9CAF88]/30 text-[#1C2419] border-b-4 border-[#E8412C] my-1 transition-colors duration-300">innovation</span>
+                <span className="inline-block px-3 sm:px-5 rounded-xl bg-[#FFC93C] text-[#2B2D31] my-1 transition-colors duration-300">innovation</span>
               </ScrollReveal>
               <ScrollReveal variant="split-mask" delay={260} duration={700} once>
-                <span className="block hover:text-[#5A6E4D] transition-colors duration-300">studio</span>
+                <span className="block hover:text-[#555961] transition-colors duration-300">studio</span>
               </ScrollReveal>
             </h1>
 
-            {/* Action Button: Swiss Vermilion (#E8412C) -> Forest-Obsidian hover */}
+            {/* Action Button: Graphite (#2B2D31) -> Signal Gold (#FFC93C) hover */}
             <ScrollReveal variant="counter-pop" delay={360} duration={700} once>
               <div className="mt-12 flex justify-center">
                 <button
                   onClick={scrollToServices}
                   data-cursor="pointer"
-                  className="group flex items-center gap-4 px-8 py-4 rounded-full bg-[#E8412C] hover:bg-[#1C2419] text-[#F7F5EF] text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-md hover:shadow-xl"
+                  className="group flex items-center gap-4 px-8 py-4 rounded-full bg-[#2B2D31] hover:bg-[#FFC93C] text-[#D9DADC] hover:text-[#2B2D31] border border-[#2B2D31] text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-md hover:shadow-xl"
                 >
                   <span>Discover Services</span>
-                  <span className="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center text-sm font-bold group-hover:translate-y-1 transition-transform">
+                  <span className="w-6 h-6 rounded-full bg-[#FFC93C]/25 group-hover:bg-[#2B2D31]/15 flex items-center justify-center text-sm font-bold group-hover:translate-y-1 transition-transform">
                     ↓
                   </span>
                 </button>
@@ -733,7 +733,7 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
                       duration={950}
                       className="h-full"
                     >
-                      <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/20 bg-[#F7F5EF] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-median-taupe hover:-translate-y-1 transition-all duration-500 h-full group">
+                      <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/20 bg-[#D9DADC] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-median-taupe hover:-translate-y-1 transition-all duration-500 h-full group">
                         <div>
                           <ScrollReveal variant="badge-drop" delay={colDelay + 120} duration={750}>
                             <div className="flex items-center justify-between mb-4">
@@ -782,7 +782,7 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
                     duration={800}
                     className="h-full"
                   >
-                    <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/15 bg-[#F7F5EF]/60 animate-pulse h-64 flex flex-col justify-between">
+                    <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/15 bg-[#D9DADC]/60 animate-pulse h-64 flex flex-col justify-between">
                       <div className="space-y-4">
                         <div className="flex justify-between items-center">
                           <div className="h-3 w-20 bg-median-taupe/20 rounded-full" />

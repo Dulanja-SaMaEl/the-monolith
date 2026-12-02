@@ -29,7 +29,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#F7F5EF]/92 backdrop-blur-md py-3 sm:py-4 border-b border-[#9CAF88]/35 shadow-sm'
+          ? 'bg-[#D9DADC]/92 backdrop-blur-md py-3 sm:py-4 border-b border-[#2B2D31]/20 shadow-sm'
           : 'bg-transparent py-4 sm:py-6 md:py-8'
       }`}
     >
@@ -67,11 +67,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           data-cursor="pointer"
           className="flex items-center gap-2 md:absolute md:left-1/2 md:-translate-x-1/2 transition-transform duration-300 hover:scale-105 focus:outline-none group"
         >
-          <span className="w-4 h-4 bg-[#1C2419] flex items-center justify-center text-[#9CAF88] text-[9px] font-bold rounded-[3px]">
+          <span className="w-4 h-4 bg-[#2B2D31] flex items-center justify-center text-[#FFC93C] text-[9px] font-bold rounded-[3px]">
             ■
           </span>
-          <span className="font-oswald text-lg sm:text-2xl font-bold tracking-[0.14em] sm:tracking-[0.2em] text-[#1C2419] uppercase transition-colors whitespace-nowrap">
-            MONOLITH<span className="ml-1 px-1.5 py-0.5 rounded bg-[#E8412C] text-[#F7F5EF] text-base sm:text-xl">LK</span>
+          <span className="font-oswald text-lg sm:text-2xl font-bold tracking-[0.14em] sm:tracking-[0.2em] text-[#2B2D31] uppercase transition-colors whitespace-nowrap">
+            MONOLITH<span className="ml-1 px-1.5 py-0.5 rounded bg-[#FFC93C] text-[#2B2D31] text-base sm:text-xl">LK</span>
           </span>
         </button>
 
@@ -82,9 +82,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={() => navigate('/portal/login')}
             data-cursor="pointer"
             aria-label="Open Client & Studio Portal"
-            className="flex items-center gap-1.5 h-9 sm:h-10 px-3 sm:px-4 rounded-full border border-[#1C2419] bg-[#1C2419] text-[#F7F5EF] hover:bg-[#E8412C] hover:border-[#E8412C] hover:text-[#F7F5EF] text-[10px] sm:text-[11px] font-mono uppercase tracking-wider font-semibold transition-all duration-300"
+            className="flex items-center gap-1.5 h-9 sm:h-10 px-3 sm:px-4 rounded-full border border-[#2B2D31] bg-[#2B2D31] text-[#D9DADC] hover:bg-[#FFC93C] hover:border-[#2B2D31] hover:text-[#2B2D31] text-[10px] sm:text-[11px] font-mono uppercase tracking-wider font-semibold transition-all duration-300"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#9CAF88] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#FFC93C] animate-pulse" />
             <span>Portal</span>
           </button>
 
@@ -93,14 +93,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={openCart}
             aria-label={`Open Cart with ${totalCount} items`}
             data-cursor="pointer"
-            className="flex items-center gap-1.5 sm:gap-2 h-9 sm:h-10 px-2.5 sm:px-3.5 rounded-full border border-[#9CAF88]/60 bg-white/80 hover:border-[#1C2419] transition-all duration-300 hover:bg-[#9CAF88]/20 group"
+            className="flex items-center gap-1.5 sm:gap-2 h-9 sm:h-10 px-2.5 sm:px-3.5 rounded-full border border-[#2B2D31]/30 bg-white/80 hover:border-[#2B2D31] transition-all duration-300 hover:bg-[#FFC93C]/25 group"
           >
             <img
               src="/assets/cart.png"
               alt="Cart"
               className="w-3.5 h-3.5 sm:w-4 sm:h-4 object-contain opacity-80 group-hover:opacity-100"
             />
-            <span className="w-4.5 h-4.5 sm:w-5 sm:h-5 rounded-full bg-[#9CAF88] text-[#1C2419] text-[10px] sm:text-[11px] font-bold flex items-center justify-center">
+            <span className="w-4.5 h-4.5 sm:w-5 sm:h-5 rounded-full bg-[#FFC93C] text-[#2B2D31] text-[10px] sm:text-[11px] font-bold flex items-center justify-center">
               {totalCount}
             </span>
           </button>

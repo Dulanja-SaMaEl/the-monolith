@@ -480,7 +480,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                 setFilterClient(e.target.value);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-xl border border-median-taupe/25 bg-[#F7F5EF] text-black"
+              className="px-3 py-2 rounded-xl border border-median-taupe/25 bg-[#D9DADC] text-black"
             >
               <option value="all">All Clients</option>
               {clients.map((c) => (
@@ -495,7 +495,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                 setFilterType(e.target.value);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-xl border border-median-taupe/25 bg-[#F7F5EF] text-black"
+              className="px-3 py-2 rounded-xl border border-median-taupe/25 bg-[#D9DADC] text-black"
             >
               <option value="all">All Billing Models</option>
               <option value="one_time">One-Time</option>
@@ -540,7 +540,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   setClientId(e.target.value);
                   setProjectId('');
                 }}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
               >
                 <option value="">-- Choose Client --</option>
                 {clients.map((c) => (
@@ -557,7 +557,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                 value={projectId}
                 onChange={(e) => setProjectId(e.target.value)}
                 disabled={!clientId}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black disabled:opacity-50"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black disabled:opacity-50"
               >
                 <option value="">-- Standalone / General Retainer --</option>
                 {clientProjects.map((p) => (
@@ -573,7 +573,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
               <select
                 value={billingType}
                 onChange={(e) => handleBillingTypeChange(e.target.value as BillingType)}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
               >
                 <option value="one_time">One-Time Payment (Fixed Total)</option>
                 <option value="monthly">Monthly Recurring (Ongoing)</option>
@@ -597,7 +597,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                     ? 'e.g. Full POS & Web Platform — 4-Month Plan'
                     : 'e.g. Custom Enterprise Platform (One-Time)'
                 }
-                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
               />
             </div>
 
@@ -612,7 +612,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   value={totalAmount}
                   onChange={(e) => setTotalAmount(e.target.value)}
                   placeholder="e.g. 500000"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
             )}
@@ -628,7 +628,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   value={installmentAmount}
                   onChange={(e) => setInstallmentAmount(e.target.value)}
                   placeholder="e.g. 45000"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
             )}
@@ -644,7 +644,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   value={totalMonths}
                   onChange={(e) => setTotalMonths(e.target.value)}
                   placeholder="e.g. 3 or 6"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
             )}
@@ -656,7 +656,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   type="date"
                   value={nextDueDate}
                   onChange={(e) => setNextDueDate(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
             )}
@@ -679,7 +679,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                       ? `Auto: ${Math.round(Number(totalAmount) / Number(totalMonths)).toLocaleString()}`
                       : 'Optional (auto-divides total)'
                   }
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
             )}
@@ -690,7 +690,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                 type="date"
                 value={startDate}
                 onChange={(e) => setStartDate(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
               />
             </div>
 
@@ -701,7 +701,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   type="date"
                   value={nextDueDate}
                   onChange={(e) => setNextDueDate(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
                 />
               </div>
             )}
@@ -713,7 +713,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                 value={planNotes}
                 onChange={(e) => setPlanNotes(e.target.value)}
                 placeholder="e.g. 50% upfront, 50% upon UAT sign-off..."
-                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black focus:outline-none focus:border-black"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black focus:outline-none focus:border-black"
               />
             </div>
           </div>
@@ -816,7 +816,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                           {badge.label}
                         </span>
                         {plan.project_title ? (
-                          <span className="px-2.5 py-0.5 rounded-full border border-median-taupe/30 bg-[#F7F5EF] text-black font-semibold">
+                          <span className="px-2.5 py-0.5 rounded-full border border-median-taupe/30 bg-[#D9DADC] text-black font-semibold">
                             Project: {plan.project_code ? `${plan.project_code} · ` : ''}
                             {plan.project_title}
                           </span>
@@ -882,7 +882,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                   </div>
 
                   {/* Balance & Progress Breakdown */}
-                  <div className="p-4 rounded-xl bg-[#F7F5EF] border border-median-taupe/15 space-y-3">
+                  <div className="p-4 rounded-xl bg-[#D9DADC] border border-median-taupe/15 space-y-3">
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
                       <div>
                         <span className="text-[10px] uppercase text-median-taupe block">
@@ -1196,27 +1196,27 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                                     required
                                     value={editingRecord.amount}
                                     onChange={(e) => setEditingRecord({ ...editingRecord, amount: Number(e.target.value) })}
-                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black font-bold"
+                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black font-bold"
                                   />
                                   <input
                                     type="date"
                                     required
                                     value={editingRecord.payment_date}
                                     onChange={(e) => setEditingRecord({ ...editingRecord, payment_date: e.target.value })}
-                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                                   />
                                   <input
                                     type="text"
                                     value={editingRecord.payment_method}
                                     onChange={(e) => setEditingRecord({ ...editingRecord, payment_method: e.target.value })}
-                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                                   />
                                   <input
                                     type="text"
                                     value={editingRecord.reference_number || ''}
                                     onChange={(e) => setEditingRecord({ ...editingRecord, reference_number: e.target.value })}
                                     placeholder="Reference #"
-                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                                    className="px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                                   />
                                 </div>
                                 <div className="flex flex-col sm:flex-row gap-2">
@@ -1225,7 +1225,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                                     value={editingRecord.notes || ''}
                                     onChange={(e) => setEditingRecord({ ...editingRecord, notes: e.target.value })}
                                     placeholder="Notes..."
-                                    className="flex-1 px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                                    className="flex-1 px-2.5 py-1.5 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                                   />
                                   <div className="flex gap-1.5 justify-end">
                                     <button
@@ -1252,7 +1252,7 @@ export const AdminPaymentsPanel: React.FC<AdminPaymentsPanelProps> = ({
                                       + {rec.currency || 'LKR'} {Number(rec.amount || 0).toLocaleString()}
                                     </strong>
                                     <span className="text-black font-semibold">{rec.payment_date}</span>
-                                    <span className="px-2 py-0.5 rounded-full bg-[#F7F5EF] border border-median-taupe/20 text-[10px] text-median-taupe">
+                                    <span className="px-2 py-0.5 rounded-full bg-[#D9DADC] border border-median-taupe/20 text-[10px] text-median-taupe">
                                       {rec.payment_method}
                                     </span>
                                     {rec.reference_number && (

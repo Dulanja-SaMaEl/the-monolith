@@ -103,34 +103,34 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
   const isGuiding = mood === 'guiding';
 
   const eyeColor = isCelebrate
-    ? '#9CAF88'
+    ? '#34D399'
     : isAlert
-    ? '#E8412C'
+    ? '#FFC93C'
     : isSleeping
-    ? 'rgba(156, 175, 136, 0.55)'
-    : '#9CAF88';
+    ? 'rgba(255, 201, 60, 0.5)'
+    : '#FFC93C';
 
   const eyeGlow = isCelebrate
-    ? '0 0 10px rgba(156, 175, 136, 0.95)'
+    ? '0 0 10px rgba(52, 211, 153, 0.9)'
     : isAlert
-    ? '0 0 12px rgba(232, 65, 44, 0.95)'
+    ? '0 0 12px rgba(255, 201, 60, 0.95)'
     : isSleeping
     ? 'none'
-    : '0 0 10px rgba(156, 175, 136, 0.85)';
+    : '0 0 10px rgba(255, 201, 60, 0.9)';
 
   const auraClass = isCelebrate
-    ? 'shadow-[0_10px_28px_rgba(156,175,136,0.45),0_0_0_1.5px_rgba(156,175,136,0.8)]'
+    ? 'shadow-[0_10px_28px_rgba(16,185,129,0.4),0_0_0_1.5px_rgba(52,211,153,0.75)]'
     : isAlert
-    ? 'shadow-[0_10px_28px_rgba(232,65,44,0.42),0_0_0_1.5px_rgba(232,65,44,0.8)]'
+    ? 'shadow-[0_10px_28px_rgba(255,201,60,0.45),0_0_0_2px_rgba(255,201,60,0.9)]'
     : isGuiding
-    ? 'shadow-[0_14px_34px_rgba(28,36,25,0.42),0_0_0_2px_rgba(232,65,44,0.9)]'
-    : 'shadow-[0_12px_28px_rgba(28,36,25,0.34),0_0_0_1.5px_rgba(156,175,136,0.75)]';
+    ? 'shadow-[0_14px_34px_rgba(43,45,49,0.45),0_0_0_2px_rgba(255,201,60,0.95)]'
+    : 'shadow-[0_12px_28px_rgba(43,45,49,0.38),0_0_0_1.5px_rgba(255,201,60,0.7)]';
 
   const eyeHeight = isSleeping ? 2 : isBlinking ? 1.5 : isCelebrate ? 6 : 9;
 
   return (
     <div className="relative inline-flex flex-col items-center select-none">
-      {/* Floating Forest-Obsidian Monolith Cube with Sage Eyes & Vermilion Accent */}
+      {/* Floating Graphite Monolith Cube with Signal Gold Eyes */}
       <button
         ref={cubeRef}
         type="button"
@@ -140,24 +140,24 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
           width: `${size}px`,
           height: `${size}px`,
         }}
-        className={`relative rounded-[14px] flex items-center justify-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8412C] transition-transform duration-300 ${
+        className={`relative rounded-[14px] flex items-center justify-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC93C] transition-transform duration-300 ${
           isSleeping ? 'scale-[0.84] opacity-85 hover:opacity-100 hover:scale-95' : 'mono-float hover:scale-105 active:scale-95'
         } ${isThinking ? '-rotate-6' : ''} ${auraClass}`}
       >
-        {/* Deep Forest-Obsidian Architectural Body */}
+        {/* Architectural Graphite Body */}
         <span
           className="absolute inset-0 rounded-[14px] overflow-hidden"
           style={{
-            background: 'linear-gradient(145deg, #2B3626 0%, #1C2419 58%, #11170F 100%)',
+            background: 'linear-gradient(145deg, #3A3D42 0%, #2B2D31 58%, #1E2023 100%)',
           }}
         >
-          {/* Subtle Sage top specular hairline */}
+          {/* Subtle Signal Gold top specular hairline */}
           <span
-            className="absolute inset-x-2 top-[2px] h-[1.5px] rounded-full opacity-80"
-            style={{ background: 'linear-gradient(90deg, transparent, #9CAF88, transparent)' }}
+            className="absolute inset-x-2 top-[2px] h-[1.5px] rounded-full opacity-85"
+            style={{ background: 'linear-gradient(90deg, transparent, #FFC93C, transparent)' }}
           />
           {/* Subtle inner architectural frame */}
-          <span className="absolute inset-[4px] rounded-[10px] border border-[#9CAF88]/30" />
+          <span className="absolute inset-[4px] rounded-[10px] border border-[#FFC93C]/25" />
         </span>
 
         {/* Expressive Minimalist Light-Bar Eyes */}
@@ -190,17 +190,17 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
           />
         </span>
 
-        {/* Subtle Bottom Swiss Vermilion Status Accent Bar */}
+        {/* Subtle Bottom Signal Gold Status Accent Bar */}
         <span
-          className="absolute bottom-[5px] w-4 h-[2px] rounded-full opacity-90"
+          className="absolute bottom-[5px] w-4 h-[2px] rounded-full opacity-95"
           style={{
-            backgroundColor: isCelebrate ? '#9CAF88' : '#E8412C',
+            backgroundColor: isCelebrate ? '#34D399' : '#FFC93C',
           }}
         />
 
         {/* Proactive Suggestion Notification Pip */}
         {badgeCount > 0 && !isSleeping && (
-          <span className="absolute -top-1.5 -right-1.5 min-w-[20px] h-[20px] px-1 rounded-full bg-[#E8412C] text-[#F7F5EF] border-2 border-[#F7F5EF] text-[10px] font-mono font-bold flex items-center justify-center shadow-sm">
+          <span className="absolute -top-1.5 -right-1.5 min-w-[20px] h-[20px] px-1 rounded-full bg-[#FFC93C] text-[#2B2D31] border-2 border-[#D9DADC] text-[10px] font-mono font-bold flex items-center justify-center shadow-sm">
             {badgeCount > 9 ? '9+' : badgeCount}
           </span>
         )}

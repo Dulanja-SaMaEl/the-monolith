@@ -127,21 +127,21 @@ export const AdminPartnersView: React.FC<{
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Partner Name *"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="text"
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
                 placeholder="Category (e.g. Cloud Infrastructure)"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="url"
                 value={website}
                 onChange={(e) => setWebsite(e.target.value)}
                 placeholder="Website URL (https://...)"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
@@ -150,7 +150,7 @@ export const AdminPartnersView: React.FC<{
                 value={desc}
                 onChange={(e) => setDesc(e.target.value)}
                 placeholder="Short partner description..."
-                className="flex-1 px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="flex-1 px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <button
                 type="submit"
@@ -228,34 +228,34 @@ export const AdminPartnersView: React.FC<{
                       required
                       value={editing.name}
                       onChange={(e) => setEditing({ ...editing, name: e.target.value })}
-                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <input
                       type="text"
                       value={editing.category}
                       onChange={(e) => setEditing({ ...editing, category: e.target.value })}
-                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <input
                       type="text"
                       value={editing.website_url || ''}
                       onChange={(e) => setEditing({ ...editing, website_url: e.target.value })}
                       placeholder="Website URL"
-                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <input
                       type="text"
                       value={editing.logo_url || ''}
                       onChange={(e) => setEditing({ ...editing, logo_url: e.target.value })}
                       placeholder="Logo URL (/assets/partner-1.png)"
-                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <input
                       type="text"
                       value={editing.description || ''}
                       onChange={(e) => setEditing({ ...editing, description: e.target.value })}
                       placeholder="Description"
-                      className="sm:col-span-2 px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="sm:col-span-2 px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <div className="sm:col-span-2 flex justify-end gap-2">
                       <button
@@ -401,14 +401,14 @@ export const AdminReviewsView: React.FC<{
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Client Full Name *"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="text"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="Role / Designation"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="text"
@@ -416,12 +416,12 @@ export const AdminReviewsView: React.FC<{
                 value={company}
                 onChange={(e) => setCompany(e.target.value)}
                 placeholder="Company Name *"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <select
                 value={rating}
                 onChange={(e) => setRating(Number(e.target.value))}
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               >
                 <option value={5}>★★★★★ (5 Stars)</option>
                 <option value={4}>★★★★☆ (4 Stars)</option>
@@ -434,7 +434,7 @@ export const AdminReviewsView: React.FC<{
               value={text}
               onChange={(e) => setText(e.target.value)}
               placeholder="Client endorsement quote..."
-              className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
             />
             <button
               type="submit"
@@ -491,7 +491,7 @@ export const AdminReviewsView: React.FC<{
                   </div>
                 </div>
 
-                <p className="text-xs sm:text-sm text-black/85 leading-relaxed bg-[#F7F5EF] p-3.5 rounded-xl border border-median-taupe/15">
+                <p className="text-xs sm:text-sm text-black/85 leading-relaxed bg-[#D9DADC] p-3.5 rounded-xl border border-median-taupe/15">
                   &ldquo;{r.review_text}&rdquo;
                 </p>
 
@@ -503,20 +503,20 @@ export const AdminReviewsView: React.FC<{
                         required
                         value={editing.client_name}
                         onChange={(e) => setEditing({ ...editing, client_name: e.target.value })}
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                       <input
                         type="text"
                         value={editing.client_title}
                         onChange={(e) => setEditing({ ...editing, client_title: e.target.value })}
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                       <input
                         type="text"
                         required
                         value={editing.company_name}
                         onChange={(e) => setEditing({ ...editing, company_name: e.target.value })}
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                     </div>
                     <textarea
@@ -524,7 +524,7 @@ export const AdminReviewsView: React.FC<{
                       required
                       value={editing.review_text}
                       onChange={(e) => setEditing({ ...editing, review_text: e.target.value })}
-                      className="w-full px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="w-full px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <div className="flex justify-end gap-2">
                       <button
@@ -677,14 +677,14 @@ export const AdminBlogView: React.FC<{
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="Article Headline *"
-                className="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="text"
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
                 placeholder="Category"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -693,21 +693,21 @@ export const AdminBlogView: React.FC<{
                 value={author}
                 onChange={(e) => setAuthor(e.target.value)}
                 placeholder="Author"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="text"
                 value={readTime}
                 onChange={(e) => setReadTime(e.target.value)}
                 placeholder="Read time (e.g. 5 min read)"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
               <input
                 type="text"
                 value={cover}
                 onChange={(e) => setCover(e.target.value)}
                 placeholder="Cover Image URL"
-                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+                className="px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
               />
             </div>
             <input
@@ -716,7 +716,7 @@ export const AdminBlogView: React.FC<{
               value={excerpt}
               onChange={(e) => setExcerpt(e.target.value)}
               placeholder="Short executive summary / excerpt *"
-              className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
             />
             <textarea
               required
@@ -724,7 +724,7 @@ export const AdminBlogView: React.FC<{
               value={content}
               onChange={(e) => setContent(e.target.value)}
               placeholder="Full article body (separate paragraphs with blank lines) *"
-              className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
             />
             <button
               type="submit"
@@ -789,26 +789,26 @@ export const AdminBlogView: React.FC<{
                         required
                         value={editing.title}
                         onChange={(e) => setEditing({ ...editing, title: e.target.value })}
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                       <input
                         type="text"
                         value={editing.category}
                         onChange={(e) => setEditing({ ...editing, category: e.target.value })}
-                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                        className="px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                       />
                     </div>
                     <input
                       type="text"
                       value={editing.excerpt}
                       onChange={(e) => setEditing({ ...editing, excerpt: e.target.value })}
-                      className="w-full px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="w-full px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <textarea
                       rows={4}
                       value={editing.content_markdown}
                       onChange={(e) => setEditing({ ...editing, content_markdown: e.target.value })}
-                      className="w-full px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
+                      className="w-full px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-black"
                     />
                     <div className="flex justify-end gap-2">
                       <button
@@ -912,7 +912,7 @@ export const AdminRequestsView: React.FC<{
                           {inq.status}
                         </span>
                       </div>
-                      <p className="text-xs font-mono text-black/80 bg-[#F7F5EF] p-3.5 rounded-xl border border-median-taupe/15">
+                      <p className="text-xs font-mono text-black/80 bg-[#D9DADC] p-3.5 rounded-xl border border-median-taupe/15">
                         {inq.brief}
                       </p>
                       {inq.status === 'new' && (
@@ -963,7 +963,7 @@ export const AdminRequestsView: React.FC<{
                           {m.status}
                         </span>
                       </div>
-                      <p className="text-xs font-mono text-black/80 bg-[#F7F5EF] p-3.5 rounded-xl border border-median-taupe/15">
+                      <p className="text-xs font-mono text-black/80 bg-[#D9DADC] p-3.5 rounded-xl border border-median-taupe/15">
                         {m.agenda}
                       </p>
                       {m.status === 'pending' && (
@@ -1014,7 +1014,7 @@ export const AdminRequestsView: React.FC<{
                           {r.status.replace('_', ' ')}
                         </span>
                       </div>
-                      <p className="text-xs font-mono text-black/80 bg-[#F7F5EF] p-3.5 rounded-xl border border-median-taupe/15">
+                      <p className="text-xs font-mono text-black/80 bg-[#D9DADC] p-3.5 rounded-xl border border-median-taupe/15">
                         {r.project_scope}
                       </p>
                       {r.status !== 'approved' && (

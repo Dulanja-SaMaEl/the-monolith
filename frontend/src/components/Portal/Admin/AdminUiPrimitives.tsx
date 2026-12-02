@@ -100,7 +100,7 @@ export const AdminToolbar: React.FC<AdminToolbarProps> = ({
           value={searchValue || ''}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder={searchPlaceholder}
-          className="w-full sm:w-64 px-3.5 py-2 rounded-xl border border-median-taupe/25 bg-[#F7F5EF] text-xs font-mono text-black focus:outline-none focus:border-black transition-colors"
+          className="w-full sm:w-64 px-3.5 py-2 rounded-xl border border-median-taupe/25 bg-[#D9DADC] text-xs font-mono text-black focus:outline-none focus:border-black transition-colors"
         />
       )}
       {extraControls}

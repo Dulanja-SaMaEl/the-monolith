@@ -94,7 +94,7 @@ export const CalendarSyncButton: React.FC<CalendarSyncButtonProps> = ({
           <button
             type="button"
             onClick={handleIcs}
-            className="w-full px-2.5 py-2 rounded-lg text-left hover:bg-[#F7F5EF] text-black flex items-center justify-between gap-2 transition-colors"
+            className="w-full px-2.5 py-2 rounded-lg text-left hover:bg-[#D9DADC] text-black flex items-center justify-between gap-2 transition-colors"
           >
             <div>
               <span className="font-bold block text-[11px]">Apple / iPhone / Outlook</span>
@@ -112,7 +112,7 @@ export const CalendarSyncButton: React.FC<CalendarSyncButtonProps> = ({
               setOpen(false);
               setTimeout(() => setSynced(false), 3000);
             }}
-            className="w-full px-2.5 py-2 rounded-lg text-left hover:bg-[#F7F5EF] text-black flex items-center justify-between gap-2 transition-colors"
+            className="w-full px-2.5 py-2 rounded-lg text-left hover:bg-[#D9DADC] text-black flex items-center justify-between gap-2 transition-colors"
           >
             <div>
               <span className="font-bold block text-[11px]">Google Calendar</span>

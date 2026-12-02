@@ -158,7 +158,7 @@ export const SystemHeartbeatMonitor: React.FC<SystemHeartbeatMonitorProps> = ({
   // ==================== COMPACT VARIANT (ADMIN PROJECTS) ====================
   if (variant === 'compact') {
     return (
-      <div className="px-3.5 py-2.5 rounded-xl bg-[#F7F5EF] border border-median-taupe/20 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+      <div className="px-3.5 py-2.5 rounded-xl bg-[#D9DADC] border border-median-taupe/20 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
         <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
           <span className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border font-bold uppercase text-[10px] ${statusConfig.pill}`}>
             <span className="relative flex h-2 w-2">
@@ -219,7 +219,7 @@ export const SystemHeartbeatMonitor: React.FC<SystemHeartbeatMonitorProps> = ({
   const paddedSlots = Math.max(0, 12 - historyBars.length);
 
   return (
-    <div className="rounded-2xl bg-[#F7F5EF] border border-median-taupe/25 overflow-hidden">
+    <div className="rounded-2xl bg-[#D9DADC] border border-median-taupe/25 overflow-hidden">
       {/* Top Live Telemetry Pulse Header */}
       <div className="px-4 sm:px-5 py-3.5 bg-white border-b border-median-taupe/15 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2.5 text-xs font-mono">
@@ -260,7 +260,7 @@ export const SystemHeartbeatMonitor: React.FC<SystemHeartbeatMonitorProps> = ({
 
         {/* Right Controls */}
         <div className="flex items-center justify-between lg:justify-end gap-2.5 shrink-0">
-          <span className="px-2.5 py-1 rounded-full bg-[#F7F5EF] border border-median-taupe/25 text-[10px] font-mono uppercase tracking-wider text-median-taupe font-semibold">
+          <span className="px-2.5 py-1 rounded-full bg-[#D9DADC] border border-median-taupe/25 text-[10px] font-mono uppercase tracking-wider text-median-taupe font-semibold">
             24/7 Watch · Monolith LK
           </span>
           <button
@@ -282,7 +282,7 @@ export const SystemHeartbeatMonitor: React.FC<SystemHeartbeatMonitorProps> = ({
           <div className="flex items-center justify-between gap-2">
             <span className="text-[10px] uppercase tracking-wider text-median-taupe">Response Latency</span>
             {heartbeat?.http_status && (
-              <span className="px-2 py-0.5 rounded-full bg-[#F7F5EF] border border-median-taupe/20 text-[10px] font-bold text-black">
+              <span className="px-2 py-0.5 rounded-full bg-[#D9DADC] border border-median-taupe/20 text-[10px] font-bold text-black">
                 HTTP {heartbeat.http_status}
               </span>
             )}
@@ -302,7 +302,7 @@ export const SystemHeartbeatMonitor: React.FC<SystemHeartbeatMonitorProps> = ({
           <div className="flex items-center justify-between gap-2">
             <span className="text-[10px] uppercase tracking-wider text-median-taupe">SSL / TLS Security</span>
             {ssl?.protocol && (
-              <span className="px-2 py-0.5 rounded-full bg-[#F7F5EF] border border-median-taupe/20 text-[10px] font-bold text-black">
+              <span className="px-2 py-0.5 rounded-full bg-[#D9DADC] border border-median-taupe/20 text-[10px] font-bold text-black">
                 {ssl.protocol}
               </span>
             )}
