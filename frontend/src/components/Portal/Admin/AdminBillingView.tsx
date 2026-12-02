@@ -240,7 +240,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
           onActionToggle={() => setMode((m) => (m === 'create' ? 'registry' : 'create'))}
           extraControls={
             mode === 'registry' ? (
-              <div className="flex flex-wrap items-center gap-1 bg-[#D9DADC] p-1 rounded-xl border border-median-taupe/20 text-[10px] font-mono">
+              <div className="flex flex-wrap items-center gap-1 bg-median-cream p-1 rounded-xl border border-median-taupe/20 text-[10px] font-mono">
                 {(['all', 'invoice', 'quotation', 'unpaid'] as const).map((f) => (
                   <button
                     key={f}
@@ -335,7 +335,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                   <select
                     value={billType}
                     onChange={(e) => setBillType(e.target.value as any)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-median-cream text-sm text-black"
                   >
                     <option value="invoice">Invoice (Payment Request)</option>
                     <option value="quotation">Formal Quotation</option>
@@ -351,7 +351,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                       setBillProjectId('');
                       setBillPaymentPlanId('');
                     }}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-median-cream text-sm text-black"
                   >
                     <option value="">-- Choose Client --</option>
                     {clients.map((c) => (
@@ -364,7 +364,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
               </div>
 
               {/* Allocation Mode */}
-              <div className="p-4 rounded-xl bg-[#D9DADC] border border-median-taupe/20 space-y-3">
+              <div className="p-4 rounded-xl bg-median-cream border border-median-taupe/20 space-y-3">
                 <label className="block font-bold uppercase text-black">Payment Allocation Mode</label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   <button
@@ -469,7 +469,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                     value={billProjectTitle}
                     onChange={(e) => setBillProjectTitle(e.target.value)}
                     placeholder="e.g. Phase 02 System Deployment"
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-median-cream text-sm text-black"
                   />
                 </div>
                 <div>
@@ -478,7 +478,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                     type="date"
                     value={billDueDate}
                     onChange={(e) => setBillDueDate(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-median-cream text-sm text-black"
                   />
                 </div>
               </div>
@@ -504,7 +504,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                       value={item.description}
                       onChange={(e) => updateLineItem(item.id, 'description', e.target.value)}
                       placeholder="Deliverable description..."
-                      className="w-full sm:flex-1 px-3 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-xs text-black"
+                      className="w-full sm:flex-1 px-3 py-2 rounded-lg border border-median-taupe/30 bg-median-cream text-xs text-black"
                     />
                     <div className="flex items-center gap-2 w-full sm:w-auto">
                       <input
@@ -512,14 +512,14 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                         min="1"
                         value={item.quantity}
                         onChange={(e) => updateLineItem(item.id, 'quantity', Number(e.target.value))}
-                        className="w-16 sm:w-14 px-2 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-xs text-center text-black"
+                        className="w-16 sm:w-14 px-2 py-2 rounded-lg border border-median-taupe/30 bg-median-cream text-xs text-center text-black"
                       />
                       <input
                         type="number"
                         step="100"
                         value={item.unit_price}
                         onChange={(e) => updateLineItem(item.id, 'unit_price', Number(e.target.value))}
-                        className="flex-1 sm:w-28 px-2 py-2 rounded-lg border border-median-taupe/30 bg-[#D9DADC] text-xs text-right text-black"
+                        className="flex-1 sm:w-28 px-2 py-2 rounded-lg border border-median-taupe/30 bg-median-cream text-xs text-right text-black"
                       />
                       <button
                         type="button"
@@ -532,7 +532,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                   </div>
                 ))}
 
-                <div className="p-3.5 rounded-xl bg-[#D9DADC] border border-median-taupe/20 flex justify-between font-bold text-sm text-black">
+                <div className="p-3.5 rounded-xl bg-median-cream border border-median-taupe/20 flex justify-between font-bold text-sm text-black">
                   <span>Total Calculation:</span>
                   <span className="font-oswald text-lg text-median-taupe">
                     LKR {lineItems.reduce((acc, i) => acc + i.total, 0).toLocaleString()}
@@ -547,7 +547,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                   value={billNotes}
                   onChange={(e) => setBillNotes(e.target.value)}
                   placeholder="Wire instructions, Net-14 clauses..."
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#D9DADC] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-median-cream text-sm text-black"
                 />
               </div>
 
@@ -599,7 +599,7 @@ export const AdminBillingView: React.FC<AdminBillingViewProps> = ({
                             className={`px-2 py-0.5 rounded-full text-[9px] font-mono font-bold uppercase border ${
                               doc.billing_scope === 'project_cover'
                                 ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                                : 'bg-[#D9DADC] text-median-taupe border-median-taupe/25'
+                                : 'bg-median-cream text-median-taupe border-median-taupe/25'
                             }`}
                           >
                             {doc.billing_scope === 'project_cover' ? 'Project Cover-Up' : 'Separate Charge'}

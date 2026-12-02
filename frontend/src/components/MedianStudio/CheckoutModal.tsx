@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import confetti from 'canvas-confetti';
 import { useCart } from './CartContext';
+import { getActivePaletteConfig } from '../../lib/themePalettes';
 
 interface CheckoutModalProps {
   isOpen: boolean;
@@ -31,11 +32,12 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
 
       // Trigger Confetti Celebration!
       try {
+        const pal = getActivePaletteConfig();
         confetti({
           particleCount: 120,
           spread: 70,
           origin: { y: 0.6 },
-          colors: ['#9F8170', '#141414', '#D9DADC', '#d4af37'],
+          colors: [pal.inkHex, pal.canvasHex, pal.accentHex, pal.mutedHex],
         });
       } catch (err) {
         // Fallback if canvas-confetti is not loaded

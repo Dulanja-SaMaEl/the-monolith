@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#2B2D31" />
+    <meta name="theme-color" content="#9F8170" />
+    <script>
+      (function () {
+        try {
+          var p = localStorage.getItem('monolith_theme_palette') || 'default';
+          if (['default', 'palette1', 'palette2', 'palette3'].indexOf(p) === -1) p = 'default';
+          document.documentElement.setAttribute('data-palette', p);
+        } catch (e) {
+          document.documentElement.setAttribute('data-palette', 'default');
+        }
+      })();
+    </script>
     <title>Monolith LK | Architectural Software Engineering & Digital Systems</title>
 
     <!-- Meta & SEO -->
@@ -30,7 +41,7 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Oswald:wght@400;500;600;700&display=swap" />
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
-  <body class="median-mode bg-[#D9DADC] text-[#2B2D31] antialiased selection:bg-[#FFC93C] selection:text-[#2B2D31]">
+  <body class="median-mode bg-median-page text-black antialiased selection:bg-median-accent selection:text-median-accent-ink">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

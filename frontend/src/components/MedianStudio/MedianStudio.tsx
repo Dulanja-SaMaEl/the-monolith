@@ -3,6 +3,7 @@ import { AuthProvider, useAuth } from '../../context/AuthContext';
 import { CartProvider, useCart } from './CartContext';
 import { Preloader } from './Preloader';
 import { CustomCursor } from './CustomCursor';
+import { PaletteSwitcher } from './PaletteSwitcher';
 import { Navbar } from './Navbar';
 import { FullscreenMenu } from './FullscreenMenu';
 import { CartDrawer } from './CartDrawer';
@@ -142,12 +143,15 @@ const MedianStudioContent: React.FC<MedianStudioProps> = () => {
   };
 
   return (
-    <div className="median-root min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-[#D9DADC] text-[#2B2D31] font-inter selection:bg-[#FFC93C] selection:text-[#2B2D31] relative">
+    <div className="median-root min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-median-page text-black font-inter selection:bg-median-accent selection:text-median-accent-ink relative">
       {/* Preloader on initial load */}
       <Preloader />
 
       {/* Smooth Magnetic Custom Cursor */}
       <CustomCursor />
+
+      {/* Live Theme Palette Switcher (Default / Palette 1 / 2 / 3) */}
+      <PaletteSwitcher />
 
       {isPortalRoute ? (
         <main className="flex-1 w-full min-w-0 overflow-x-hidden">

@@ -1,4 +1,5 @@
 import { BillingDocument, ProjectPaymentPlan, PaymentRecord } from './portalStore';
+import { getActivePaletteConfig } from './themePalettes';
 
 /**
  * Produces clean, filesystem-safe, human-readable filename segments
@@ -55,8 +56,10 @@ export const buildReceiptFilename = (
 export const generateInvoiceHtml = (doc: BillingDocument): string => {
   const isInvoice = doc.type === 'invoice';
   const typeLabel = isInvoice ? 'INVOICE' : 'QUOTATION';
-  const accentColor = '#2B2D31';
-  const goldColor = '#FFC93C';
+  const pal = getActivePaletteConfig();
+  const accentColor = pal.mutedHex;
+  const pillBg = pal.accentHex;
+  const pillInk = pal.accentInkHex;
   const formattedDate = new Date(doc.created_at).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
@@ -81,8 +84,8 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
     }
     body {
       font-family: 'Inter Tight', sans-serif;
-      background-color: #D9DADC;
-      color: #141414;
+      background-color: ${pal.canvasHex};
+      color: ${pal.inkHex};
       padding: 40px 20px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -150,8 +153,8 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       font-weight: 700;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: #2B2D31;
-      background: ${goldColor};
+      color: ${pillInk};
+      background: ${pillBg};
       padding: 4px 10px;
       border-radius: 4px;
       margin-bottom: 6px;
@@ -192,7 +195,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       margin-bottom: 36px;
     }
     .info-card {
-      background: #D9DADC;
+      background: ${pal.canvasHex};
       border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px;
       padding: 18px 20px;
@@ -235,7 +238,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       font-size: 11px;
       padding: 12px 16px;
       border-bottom: 2px solid rgba(159, 129, 112, 0.25);
-      background: #D9DADC;
+      background: ${pal.canvasHex};
     }
     thead th.text-right {
       text-align: right;
@@ -288,7 +291,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       color: ${accentColor};
     }
     .terms-box {
-      background: #D9DADC;
+      background: ${pal.canvasHex};
       border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px;
       padding: 18px;
@@ -584,6 +587,7 @@ export const generatePaymentReceiptHtml = (
       : 'One-Time Fixed Package';
 
   const pdfTitle = buildReceiptFilename(plan, record);
+  const pal = getActivePaletteConfig();
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -597,8 +601,8 @@ export const generatePaymentReceiptHtml = (
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter Tight', sans-serif;
-      background: #D9DADC;
-      color: #141414;
+      background: ${pal.canvasHex};
+      color: ${pal.inkHex};
       padding: 36px 20px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -623,16 +627,16 @@ export const generatePaymentReceiptHtml = (
     }
     .brand { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
     .cube {
-      width: 16px; height: 16px; background: #000; color: #fff;
+      width: 16px; height: 16px; background: ${pal.inkHex}; color: #fff;
       display: inline-flex; align-items: center; justify-content: center;
       font-size: 9px; font-weight: 700;
     }
     .brand-title {
       font-family: 'Oswald', sans-serif; font-size: 22px; font-weight: 700;
-      letter-spacing: 0.18em; text-transform: uppercase; color: #000;
+      letter-spacing: 0.18em; text-transform: uppercase; color: ${pal.inkHex};
     }
-    .brand-title span { color: #9F8170; margin-left: 3px; }
-    .meta-sub { font-size: 11px; color: rgba(159, 129, 112, 0.92); line-height: 1.6; }
+    .brand-title span { color: ${pal.mutedHex}; margin-left: 3px; }
+    .meta-sub { font-size: 11px; color: ${pal.mutedHex}; line-height: 1.6; }
     .right-meta { text-align: right; }
     .pill {
       display: inline-block; font-size: 10px; font-weight: 700;
@@ -641,7 +645,7 @@ export const generatePaymentReceiptHtml = (
     }
     .rcp-no {
       font-family: 'Oswald', sans-serif; font-size: 26px; font-weight: 700;
-      color: #000; letter-spacing: 0.05em;
+      color: ${pal.inkHex}; letter-spacing: 0.05em;
     }
     .verified-stamp {
       display: inline-block; margin-top: 4px; font-size: 10px; font-weight: 700;
@@ -649,7 +653,7 @@ export const generatePaymentReceiptHtml = (
       background: #ECFDF5; border: 1px solid #A7F3D0; padding: 3px 8px; border-radius: 4px;
     }
     .amount-banner {
-      background: #D9DADC;
+      background: ${pal.canvasHex};
       border: 1px solid rgba(159, 129, 112, 0.25);
       border-left: 4px solid #065F46;
       border-radius: 12px;
@@ -662,25 +666,25 @@ export const generatePaymentReceiptHtml = (
     }
     .amount-label {
       font-size: 10px; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.14em; color: #9F8170; margin-bottom: 4px;
+      letter-spacing: 0.14em; color: ${pal.mutedHex}; margin-bottom: 4px;
     }
     .amount-value {
       font-family: 'Oswald', sans-serif; font-size: 34px; font-weight: 700; color: #065F46;
     }
     .date-box { text-align: right; font-size: 12px; color: #4b5563; }
-    .date-box strong { color: #000; font-family: 'Oswald', sans-serif; font-size: 16px; display: block; }
+    .date-box strong { color: ${pal.inkHex}; font-family: 'Oswald', sans-serif; font-size: 16px; display: block; }
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
     .box {
-      background: #D9DADC; border: 1px solid rgba(159, 129, 112, 0.2);
+      background: ${pal.canvasHex}; border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px; padding: 16px 18px;
     }
     .box-label {
       font-size: 10px; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.12em; color: #9F8170; margin-bottom: 6px;
+      letter-spacing: 0.12em; color: ${pal.mutedHex}; margin-bottom: 6px;
     }
     .box-title {
       font-family: 'Oswald', sans-serif; font-size: 17px; font-weight: 700;
-      color: #000; text-transform: uppercase; margin-bottom: 4px;
+      color: ${pal.inkHex}; text-transform: uppercase; margin-bottom: 4px;
     }
     .box-text { font-size: 12px; color: #4b5563; line-height: 1.5; }
     .details-table { width: 100%; border-collapse: collapse; margin-bottom: 26px; font-size: 12px; }
@@ -689,23 +693,23 @@ export const generatePaymentReceiptHtml = (
     }
     .details-table td:first-child {
       font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
-      color: #9F8170; width: 42%; font-size: 11px;
+      color: ${pal.mutedHex}; width: 42%; font-size: 11px;
     }
-    .details-table td:last-child { color: #000; font-weight: 600; text-align: right; }
+    .details-table td:last-child { color: ${pal.inkHex}; font-weight: 600; text-align: right; }
     .notes {
-      background: #D9DADC; border: 1px solid rgba(159, 129, 112, 0.2);
+      background: ${pal.canvasHex}; border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px; padding: 14px 18px; font-size: 11px; color: #4b5563; margin-bottom: 28px;
     }
     .sig-row {
       display: grid; grid-template-columns: 1fr 1fr; gap: 36px;
       border-top: 1px solid rgba(159, 129, 112, 0.2); padding-top: 24px;
     }
-    .sig-line { height: 1px; background: #000; margin-bottom: 8px; }
+    .sig-line { height: 1px; background: ${pal.inkHex}; margin-bottom: 8px; }
     .sig-name {
       font-family: 'Oswald', sans-serif; font-size: 14px; font-weight: 700;
-      color: #000; text-transform: uppercase; letter-spacing: 0.05em;
+      color: ${pal.inkHex}; text-transform: uppercase; letter-spacing: 0.05em;
     }
-    .sig-role { font-size: 10px; text-transform: uppercase; color: #9F8170; }
+    .sig-role { font-size: 10px; text-transform: uppercase; color: ${pal.mutedHex}; }
     .footer-note {
       margin-top: 28px; text-align: center; font-size: 10px;
       color: rgba(159, 129, 112, 0.7); text-transform: uppercase; letter-spacing: 0.14em;

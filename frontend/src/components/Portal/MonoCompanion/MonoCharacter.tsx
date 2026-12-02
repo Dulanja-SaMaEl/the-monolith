@@ -1,4 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
+import { getActivePaletteConfig } from '../../../lib/themePalettes';
 
 export type MonoMood = 'idle' | 'guiding' | 'thinking' | 'celebrate' | 'alert' | 'sleeping';
 
@@ -23,6 +24,13 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
   const cubeRef = useRef<HTMLButtonElement | null>(null);
   const [gaze, setGaze] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [isBlinking, setIsBlinking] = useState(false);
+  const [palette, setPalette] = useState(() => getActivePaletteConfig());
+
+  useEffect(() => {
+    const syncPalette = () => setPalette(getActivePaletteConfig());
+    window.addEventListener('monolith-palette-change', syncPalette);
+    return () => window.removeEventListener('monolith-palette-change', syncPalette);
+  }, []);
 
   // Natural randomized blink cycle (paused when sleeping)
   useEffect(() => {
@@ -105,32 +113,32 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
   const eyeColor = isCelebrate
     ? '#34D399'
     : isAlert
-    ? '#FFC93C'
+    ? '#FBBF24'
     : isSleeping
-    ? 'rgba(255, 201, 60, 0.5)'
-    : '#FFC93C';
+    ? 'rgba(250, 248, 245, 0.5)'
+    : palette.monoEyeHex;
 
   const eyeGlow = isCelebrate
     ? '0 0 10px rgba(52, 211, 153, 0.9)'
     : isAlert
-    ? '0 0 12px rgba(255, 201, 60, 0.95)'
+    ? '0 0 12px rgba(251, 191, 36, 0.95)'
     : isSleeping
     ? 'none'
-    : '0 0 10px rgba(255, 201, 60, 0.9)';
+    : `0 0 10px ${palette.monoEyeHex}`;
 
   const auraClass = isCelebrate
     ? 'shadow-[0_10px_28px_rgba(16,185,129,0.4),0_0_0_1.5px_rgba(52,211,153,0.75)]'
     : isAlert
-    ? 'shadow-[0_10px_28px_rgba(255,201,60,0.45),0_0_0_2px_rgba(255,201,60,0.9)]'
+    ? 'shadow-[0_10px_28px_rgba(245,158,11,0.4),0_0_0_2px_rgba(251,191,36,0.9)]'
     : isGuiding
-    ? 'shadow-[0_14px_34px_rgba(43,45,49,0.45),0_0_0_2px_rgba(255,201,60,0.95)]'
-    : 'shadow-[0_12px_28px_rgba(43,45,49,0.38),0_0_0_1.5px_rgba(255,201,60,0.7)]';
+    ? 'shadow-[0_14px_34px_rgba(0,0,0,0.42),0_0_0_2px_rgb(var(--ml-accent))]'
+    : 'shadow-[0_12px_28px_rgba(0,0,0,0.34),0_0_0_1.5px_rgb(var(--ml-accent)/0.75)]';
 
   const eyeHeight = isSleeping ? 2 : isBlinking ? 1.5 : isCelebrate ? 6 : 9;
 
   return (
     <div className="relative inline-flex flex-col items-center select-none">
-      {/* Floating Graphite Monolith Cube with Signal Gold Eyes */}
+      {/* Floating Monolith Cube — Dynamically adapts to active palette */}
       <button
         ref={cubeRef}
         type="button"
@@ -140,24 +148,24 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
           width: `${size}px`,
           height: `${size}px`,
         }}
-        className={`relative rounded-[14px] flex items-center justify-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC93C] transition-transform duration-300 ${
+        className={`relative rounded-[14px] flex items-center justify-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-median-accent transition-transform duration-300 ${
           isSleeping ? 'scale-[0.84] opacity-85 hover:opacity-100 hover:scale-95' : 'mono-float hover:scale-105 active:scale-95'
         } ${isThinking ? '-rotate-6' : ''} ${auraClass}`}
       >
-        {/* Architectural Graphite Body */}
+        {/* Dynamic Architectural Body */}
         <span
           className="absolute inset-0 rounded-[14px] overflow-hidden"
           style={{
-            background: 'linear-gradient(145deg, #3A3D42 0%, #2B2D31 58%, #1E2023 100%)',
+            background: palette.monoBodyGradient,
           }}
         >
-          {/* Subtle Signal Gold top specular hairline */}
+          {/* Dynamic Accent top specular hairline */}
           <span
             className="absolute inset-x-2 top-[2px] h-[1.5px] rounded-full opacity-85"
-            style={{ background: 'linear-gradient(90deg, transparent, #FFC93C, transparent)' }}
+            style={{ background: `linear-gradient(90deg, transparent, ${palette.accentHex}, transparent)` }}
           />
           {/* Subtle inner architectural frame */}
-          <span className="absolute inset-[4px] rounded-[10px] border border-[#FFC93C]/25" />
+          <span className="absolute inset-[4px] rounded-[10px] border border-median-accent/30" />
         </span>
 
         {/* Expressive Minimalist Light-Bar Eyes */}
@@ -190,17 +198,17 @@ export const MonoCharacter: React.FC<MonoCharacterProps> = ({
           />
         </span>
 
-        {/* Subtle Bottom Signal Gold Status Accent Bar */}
+        {/* Subtle Bottom Accent Status Bar */}
         <span
           className="absolute bottom-[5px] w-4 h-[2px] rounded-full opacity-95"
           style={{
-            backgroundColor: isCelebrate ? '#34D399' : '#FFC93C',
+            backgroundColor: isCelebrate ? '#34D399' : palette.accentHex,
           }}
         />
 
         {/* Proactive Suggestion Notification Pip */}
         {badgeCount > 0 && !isSleeping && (
-          <span className="absolute -top-1.5 -right-1.5 min-w-[20px] h-[20px] px-1 rounded-full bg-[#FFC93C] text-[#2B2D31] border-2 border-[#D9DADC] text-[10px] font-mono font-bold flex items-center justify-center shadow-sm">
+          <span className="absolute -top-1.5 -right-1.5 min-w-[20px] h-[20px] px-1 rounded-full bg-median-accent text-median-accent-ink border-2 border-median-cream text-[10px] font-mono font-bold flex items-center justify-center shadow-sm">
             {badgeCount > 9 ? '9+' : badgeCount}
           </span>
         )}

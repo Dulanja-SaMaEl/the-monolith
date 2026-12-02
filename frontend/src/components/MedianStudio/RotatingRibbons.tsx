@@ -16,12 +16,12 @@ export const RotatingRibbons: React.FC<RotatingRibbonsProps> = ({ navigate }) =>
   };
 
   return (
-    <div className="relative py-20 sm:py-28 md:py-36 overflow-hidden select-none bg-[#D9DADC] contain-paint">
-      {/* Background Ribbon 2: Signal Gold (#FFC93C) with Graphite text */}
+    <div className="relative py-20 sm:py-28 md:py-36 overflow-hidden select-none bg-median-page contain-paint">
+      {/* Background Ribbon 2: Secondary Accent */}
       <div
         onClick={handleClick}
         data-cursor="pointer"
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140vw] bg-[#FFC93C] text-[#2B2D31] py-4 md:py-6 flex items-center cursor-pointer shadow-lg transition-transform duration-500 hover:scale-105 will-change-transform"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140vw] bg-median-accent2/75 text-median-accent2-ink py-4 md:py-6 flex items-center cursor-pointer shadow-lg transition-transform duration-500 hover:scale-105 will-change-transform"
         style={{
           transform: 'translate(-50%, -50%) rotate(6deg) scale(1.15)',
         }}
@@ -29,20 +29,20 @@ export const RotatingRibbons: React.FC<RotatingRibbonsProps> = ({ navigate }) =>
         <div className="flex whitespace-nowrap animate-marquee-right will-change-transform">
           {[...repeatedText, ...repeatedText].map((text, idx) => (
             <div key={idx} className="flex items-center">
-              <span className="font-oswald text-4xl sm:text-6xl md:text-7xl font-bold uppercase tracking-tight mx-4 text-[#2B2D31]">
+              <span className="font-oswald text-4xl sm:text-6xl md:text-7xl font-bold uppercase tracking-tight mx-4 text-median-accent2-ink">
                 {text}
               </span>
-              <span className="w-3 h-3 rounded-full bg-[#2B2D31] mx-3 inline-block" />
+              <span className="w-3 h-3 rounded-full bg-median-accent2-ink mx-3 inline-block" />
             </div>
           ))}
         </div>
       </div>
 
-      {/* Foreground Ribbon 1: Architectural Graphite (#2B2D31) with Signal Gold dots */}
+      {/* Foreground Ribbon 1: Primary Ink with Accent Dots */}
       <div
         onClick={handleClick}
         data-cursor="pointer"
-        className="relative z-10 w-[140vw] -left-[20vw] bg-[#2B2D31] text-[#D9DADC] py-5 md:py-7 flex items-center cursor-pointer shadow-2xl transition-all duration-500 hover:scale-[1.18] group"
+        className="relative z-10 w-[140vw] -left-[20vw] bg-black text-white py-5 md:py-7 flex items-center cursor-pointer shadow-2xl transition-all duration-500 hover:scale-[1.18] group"
         style={{
           transform: 'rotate(-6deg) scale(1.15)',
         }}
@@ -50,10 +50,10 @@ export const RotatingRibbons: React.FC<RotatingRibbonsProps> = ({ navigate }) =>
         <div className="flex whitespace-nowrap animate-marquee-left group-hover:[animation-play-state:paused]">
           {[...repeatedText, ...repeatedText].map((text, idx) => (
             <div key={idx} className="flex items-center">
-              <span className="font-oswald text-4xl sm:text-6xl md:text-7xl font-bold uppercase tracking-tight mx-4 text-[#D9DADC] drop-shadow-sm">
+              <span className="font-oswald text-4xl sm:text-6xl md:text-7xl font-bold uppercase tracking-tight mx-4 text-white drop-shadow-sm">
                 {text}
               </span>
-              <span className="w-3.5 h-3.5 rounded-full bg-[#FFC93C] mx-3 inline-block" />
+              <span className="w-3.5 h-3.5 rounded-full bg-median-accent mx-3 inline-block" />
             </div>
           ))}
         </div>

@@ -264,7 +264,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ navigate, initialSec
                   {srv.capabilities.map((cap, cIdx) => (
                     <div
                       key={cIdx}
-                      className="p-6 rounded-2xl border border-median-taupe/20 bg-[#D9DADC] hover:border-median-taupe hover:bg-white transition-all duration-300 shadow-sm flex flex-col justify-between"
+                      className="p-6 rounded-2xl border border-median-taupe/20 bg-median-cream hover:border-median-taupe hover:bg-white transition-all duration-300 shadow-sm flex flex-col justify-between"
                     >
                       <div>
                         <div className="flex items-center justify-between mb-3">
@@ -356,7 +356,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ navigate, initialSec
       {/* ================= FINAL ARCHITECTURAL CONVERSION BANNER ================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 mt-24">
         <ScrollReveal variant="badge-drop" duration={800}>
-          <div className="rounded-3xl border border-median-taupe/30 bg-[#D9DADC] p-10 sm:p-16 text-center shadow-lg relative overflow-hidden">
+          <div className="rounded-3xl border border-median-taupe/30 bg-median-cream p-10 sm:p-16 text-center shadow-lg relative overflow-hidden">
             <span className="text-xs font-bold tracking-widest uppercase text-median-taupe block mb-4">
               Direct Architectural Engagement
             </span>

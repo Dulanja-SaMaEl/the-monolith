@@ -2,6 +2,90 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ====================================================================
+   MONOLITH LK LIVE SWITCHABLE THEME PALETTES (0ms Runtime CSS Tokens)
+   ==================================================================== */
+
+:root,
+html[data-palette="default"] {
+  --ml-ink: 0 0 0;                /* #000000 */
+  --ml-canvas: 250 248 245;       /* #FAF8F5 */
+  --ml-page-bg: 255 255 255;      /* #FFFFFF */
+  --ml-muted: 159 129 112;        /* #9F8170 */
+  --ml-accent: 159 129 112;       /* #9F8170 */
+  --ml-accent-ink: 255 255 255;   /* #FFFFFF */
+  --ml-accent2: 159 129 112;      /* #9F8170 */
+  --ml-accent2-ink: 255 255 255;  /* #FFFFFF */
+  --ml-footer-bg: 255 255 255;    /* #FFFFFF */
+  --ml-footer-fg: 0 0 0;          /* #000000 */
+  --ml-footer-muted: 159 129 112; /* #9F8170 */
+  --ml-preloader-bg: 159 129 112; /* #9F8170 */
+  --ml-preloader-fg: 255 255 255; /* #FFFFFF */
+  --ml-preloader-bar: 255 255 255;
+  --ml-scroll-thumb: 159 129 112;
+  --ml-scroll-hover: 20 20 20;
+}
+
+/* Palette 1: Deep Espresso (#382418) · Warm Cream (#F2E8DA) · Sky Ice Blue (#8EC5FF) */
+html[data-palette="palette1"] {
+  --ml-ink: 56 36 24;             /* #382418 */
+  --ml-canvas: 242 232 218;       /* #F2E8DA */
+  --ml-page-bg: 242 232 218;      /* #F2E8DA */
+  --ml-muted: 107 79 63;          /* #6B4F3F */
+  --ml-accent: 142 197 255;       /* #8EC5FF */
+  --ml-accent-ink: 56 36 24;      /* #382418 */
+  --ml-accent2: 142 197 255;      /* #8EC5FF */
+  --ml-accent2-ink: 56 36 24;     /* #382418 */
+  --ml-footer-bg: 56 36 24;       /* #382418 */
+  --ml-footer-fg: 242 232 218;    /* #F2E8DA */
+  --ml-footer-muted: 242 232 218;
+  --ml-preloader-bg: 56 36 24;
+  --ml-preloader-fg: 242 232 218;
+  --ml-preloader-bar: 142 197 255;
+  --ml-scroll-thumb: 56 36 24;
+  --ml-scroll-hover: 142 197 255;
+}
+
+/* Palette 2: Muted Sage (#9CAF88) · Warm Alabaster (#F7F5EF) · Swiss Vermilion (#E8412C) */
+html[data-palette="palette2"] {
+  --ml-ink: 28 36 25;             /* #1C2419 */
+  --ml-canvas: 247 245 239;       /* #F7F5EF */
+  --ml-page-bg: 247 245 239;      /* #F7F5EF */
+  --ml-muted: 90 110 77;          /* #5A6E4D */
+  --ml-accent: 232 65 44;         /* #E8412C */
+  --ml-accent-ink: 247 245 239;   /* #F7F5EF */
+  --ml-accent2: 156 175 136;      /* #9CAF88 */
+  --ml-accent2-ink: 28 36 25;     /* #1C2419 */
+  --ml-footer-bg: 28 36 25;       /* #1C2419 */
+  --ml-footer-fg: 247 245 239;    /* #F7F5EF */
+  --ml-footer-muted: 247 245 239;
+  --ml-preloader-bg: 28 36 25;
+  --ml-preloader-fg: 247 245 239;
+  --ml-preloader-bar: 232 65 44;
+  --ml-scroll-thumb: 156 175 136;
+  --ml-scroll-hover: 232 65 44;
+}
+
+/* Palette 3: Architectural Graphite (#2B2D31) · Concrete Silver (#D9DADC) · Signal Gold (#FFC93C) */
+html[data-palette="palette3"] {
+  --ml-ink: 43 45 49;             /* #2B2D31 */
+  --ml-canvas: 217 218 220;       /* #D9DADC */
+  --ml-page-bg: 217 218 220;      /* #D9DADC */
+  --ml-muted: 85 89 97;           /* #555961 */
+  --ml-accent: 255 201 60;        /* #FFC93C */
+  --ml-accent-ink: 43 45 49;      /* #2B2D31 */
+  --ml-accent2: 255 201 60;       /* #FFC93C */
+  --ml-accent2-ink: 43 45 49;     /* #2B2D31 */
+  --ml-footer-bg: 43 45 49;       /* #2B2D31 */
+  --ml-footer-fg: 217 218 220;    /* #D9DADC */
+  --ml-footer-muted: 217 218 220;
+  --ml-preloader-bg: 43 45 49;
+  --ml-preloader-fg: 217 218 220;
+  --ml-preloader-bar: 255 201 60;
+  --ml-scroll-thumb: 43 45 49;
+  --ml-scroll-hover: 255 201 60;
+}
+
 @layer base {
   *, *::before, *::after {
     box-sizing: border-box;
@@ -12,7 +96,7 @@
   html {
     scroll-behavior: smooth;
     color-scheme: light;
-    background-color: #D9DADC;
+    background-color: rgb(var(--ml-page-bg));
     font-family: 'Inter Tight', sans-serif;
     overflow-x: hidden;
     overflow-x: clip;
@@ -23,8 +107,8 @@
   }
 
   body, #root {
-    background-color: #D9DADC;
-    color: #2B2D31;
+    background-color: rgb(var(--ml-page-bg));
+    color: rgb(var(--ml-ink));
     font-family: 'Inter Tight', sans-serif;
     font-weight: 500;
     line-height: 1.6;
@@ -38,6 +122,7 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     -webkit-tap-highlight-color: transparent;
+    transition: background-color 260ms ease, color 260ms ease;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -61,23 +146,23 @@
   }
 
   html.median-mode, body.median-mode {
-    background-color: #D9DADC !important;
-    color: #2B2D31 !important;
+    background-color: rgb(var(--ml-page-bg)) !important;
+    color: rgb(var(--ml-ink)) !important;
     color-scheme: light !important;
   }
 
   html.median-mode ::-webkit-scrollbar-track,
   body.median-mode ::-webkit-scrollbar-track {
-    background: #D9DADC !important;
+    background: rgb(var(--ml-canvas)) !important;
   }
   html.median-mode ::-webkit-scrollbar-thumb,
   body.median-mode ::-webkit-scrollbar-thumb {
-    background: #2B2D31 !important;
+    background: rgb(var(--ml-scroll-thumb)) !important;
     border-radius: 9999px !important;
   }
   html.median-mode ::-webkit-scrollbar-thumb:hover,
   body.median-mode ::-webkit-scrollbar-thumb:hover {
-    background: #FFC93C !important;
+    background: rgb(var(--ml-scroll-hover)) !important;
   }
 
   /* Custom subtle scrollbar */
@@ -86,24 +171,28 @@
     height: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #D9DADC;
+    background: rgb(var(--ml-canvas));
   }
   ::-webkit-scrollbar-thumb {
-    background: #2B2D31;
+    background: rgb(var(--ml-scroll-thumb));
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #FFC93C;
+    background: rgb(var(--ml-scroll-hover));
   }
 }
 
 @layer components {
   /* Median Editorial Architectural Lines */
   .line-full {
-    background-color: #2B2D31;
-    background-image: linear-gradient(to bottom, #D9DADC 10%, #2B2D31 50%, #D9DADC 90%);
-    opacity: 0.16;
-    mix-blend-mode: multiply;
+    background-color: rgb(var(--ml-muted));
+    background-image: linear-gradient(
+      to bottom,
+      rgb(var(--ml-page-bg)) 10%,
+      rgb(var(--ml-muted)) 50%,
+      rgb(var(--ml-page-bg)) 90%
+    );
+    opacity: 0.22;
     width: 1px;
     height: 100%;
   }
@@ -131,18 +220,15 @@
     animation: fadeInModal 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
-  /* Scoped Haute Editorial Styles - Monolith LK Palette 3 (#2B2D31 / #D9DADC / #FFC93C) */
+  /* Scoped Haute Editorial Styles - Monolith LK Dynamic Theme Engine */
   .median-root {
-    --color: #2B2D31;
-    --concrete: #D9DADC;
-    --gold: #FFC93C;
-    --cream: #D9DADC;
-    --black: #D9DADC;
-    --black-2: #2B2D31;
+    --color: rgb(var(--ml-ink));
+    --black: rgb(var(--ml-page-bg));
+    --black-2: rgb(var(--ml-ink));
     font-family: 'Inter Tight', sans-serif !important;
     font-weight: 500;
-    color: #2B2D31;
-    background-color: #D9DADC;
+    color: rgb(var(--ml-ink));
+    background-color: rgb(var(--ml-page-bg));
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -165,8 +251,8 @@
   }
 
   .median-root ::selection {
-    background-color: #FFC93C !important;
-    color: #2B2D31 !important;
+    background-color: rgb(var(--ml-accent)) !important;
+    color: rgb(var(--ml-accent-ink)) !important;
   }
 
   /* MONO Floating Obsidian Companion — Pure 60fps GPU Animations */
@@ -192,10 +278,10 @@
 
   @keyframes monoSpotlightPulse {
     0%, 100% {
-      box-shadow: 0 0 0 2px #FFC93C, 0 0 26px rgba(255, 201, 60, 0.55);
+      box-shadow: 0 0 0 2px rgb(var(--ml-accent)), 0 0 26px rgb(var(--ml-accent) / 0.5);
     }
     50% {
-      box-shadow: 0 0 0 4px rgba(255, 201, 60, 0.85), 0 0 38px rgba(255, 201, 60, 0.7);
+      box-shadow: 0 0 0 4px rgb(var(--ml-accent) / 0.8), 0 0 38px rgb(var(--ml-accent) / 0.65);
     }
   }
 
@@ -211,7 +297,7 @@
 
   .mono-spotlight {
     animation: monoSpotlightPulse 2s ease-in-out infinite;
-    background: rgba(255, 201, 60, 0.14);
+    background: rgb(var(--ml-accent) / 0.12);
   }
 
   @media (prefers-reduced-motion: reduce) {

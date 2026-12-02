@@ -1,14 +1,23 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { RotatingRibbons } from './RotatingRibbons';
 import { ScrollReveal, StaggerContainer } from './ScrollReveal';
+import { getActivePaletteConfig, ThemePaletteConfig } from '../../lib/themePalettes';
 
 interface StyleGuidePageProps {
   navigate: (route: string) => void;
 }
 
 export const StyleGuidePage: React.FC<StyleGuidePageProps> = ({ navigate }) => {
+  const [pal, setPal] = useState<ThemePaletteConfig>(() => getActivePaletteConfig());
+
+  useEffect(() => {
+    const onPaletteChange = () => setPal(getActivePaletteConfig());
+    window.addEventListener('monolith-palette-change', onPaletteChange);
+    return () => window.removeEventListener('monolith-palette-change', onPaletteChange);
+  }, []);
+
   return (
-    <div className="pt-32 pb-16 bg-white text-median-taupe">
+    <div className="pt-32 pb-16 bg-median-page text-median-taupe">
       {/* Header */}
       <section className="max-w-7xl mx-auto px-6 md:px-12 mb-16">
         <ScrollReveal variant="scale-up" duration={900}>
@@ -49,34 +58,33 @@ export const StyleGuidePage: React.FC<StyleGuidePageProps> = ({ navigate }) => {
         >
           {[
             {
-              name: 'Monolith Taupe / Bronze',
-              hex: '#9F8170',
+              name: 'Primary Accent',
+              hex: pal.accentHex,
+              bg: 'bg-median-accent',
+              text: 'text-median-accent-ink',
+              role: `Active Palette · ${pal.shortLabel}`,
+            },
+            {
+              name: 'Muted Editorial Tone',
+              hex: pal.mutedHex,
               bg: 'bg-median-taupe',
               text: 'text-white',
-              role: 'Primary Brand Token (--color)',
+              role: 'Secondary Metadata & Hairlines',
             },
             {
-              name: 'Pure Canvas White',
-              hex: '#FFFFFF',
-              bg: 'bg-white',
-              text: 'text-black',
-              border: 'border border-median-taupe/30',
-              role: 'Surface Background (--black)',
-            },
-            {
-              name: 'Stark Editorial Black',
-              hex: '#000000',
+              name: 'Primary Ink',
+              hex: pal.inkHex,
               bg: 'bg-black',
               text: 'text-white',
-              role: 'High Contrast Lines (--black-2)',
+              role: 'Typography & Structural Chrome',
             },
             {
-              name: 'Subtle Cream Tint',
-              hex: '#D9DADC',
-              bg: 'bg-[#D9DADC]',
+              name: 'Canvas Surface',
+              hex: pal.canvasHex,
+              bg: 'bg-median-cream',
               text: 'text-black',
               border: 'border border-median-taupe/30',
-              role: 'Secondary Card Surfaces',
+              role: 'Background & Card Surfaces',
             },
           ].map((c) => (
             <div

@@ -95,7 +95,7 @@ export const CustomCursor: React.FC = () => {
       {/* Center pinpoint */}
       <div
         ref={dotRef}
-        className={`fixed top-0 left-0 w-2 h-2 rounded-full bg-[#2B2D31] pointer-events-none transition-opacity duration-150 will-change-transform ${
+        className={`fixed top-0 left-0 w-2 h-2 rounded-full bg-black pointer-events-none transition-opacity duration-150 will-change-transform ${
           cursorType === 'work' ? 'opacity-0' : 'opacity-100'
         }`}
         style={{ transform: 'translate3d(-100px, -100px, 0) translate(-50%, -50%)' }}
@@ -107,15 +107,15 @@ export const CustomCursor: React.FC = () => {
         id="cursor-follower"
         className={`fixed top-0 left-0 pointer-events-none transition-[width,height,background-color,border-color,border-radius] duration-300 ease-out flex items-center justify-center select-none will-change-transform ${
           cursorType === 'work'
-            ? 'w-32 h-32 rounded-full bg-[#2B2D31] border-2 border-[#FFC93C] text-[#FFC93C] shadow-2xl scale-100'
+            ? 'w-32 h-32 rounded-full bg-black border-2 border-median-accent text-median-accent shadow-2xl scale-100'
             : cursorType === 'pointer'
-            ? 'w-12 h-12 rounded-full border-2 border-[#FFC93C] bg-[#FFC93C]/25 scale-110'
-            : 'w-8 h-8 rounded-full border border-[#2B2D31]/55 bg-[#FFC93C]/10'
+            ? 'w-12 h-12 rounded-full border-2 border-median-accent bg-median-accent/20 scale-110'
+            : 'w-8 h-8 rounded-full border border-black/50 bg-median-accent/10'
         }`}
         style={{ transform: 'translate3d(-100px, -100px, 0) translate(-50%, -50%)' }}
       >
         {cursorType === 'work' && (
-          <div className="text-center font-inter font-bold text-xs uppercase tracking-wider text-[#FFC93C] leading-tight animate-fade-in">
+          <div className="text-center font-inter font-bold text-xs uppercase tracking-wider text-median-accent leading-tight animate-fade-in">
             View
             <br />
             Project
