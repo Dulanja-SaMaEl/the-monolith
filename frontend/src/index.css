@@ -12,7 +12,7 @@
   html {
     scroll-behavior: smooth;
     color-scheme: light;
-    background-color: #ffffff;
+    background-color: #F2E8DA;
     font-family: 'Inter Tight', sans-serif;
     overflow-x: hidden;
     overflow-x: clip;
@@ -23,8 +23,8 @@
   }
 
   body, #root {
-    background-color: #ffffff;
-    color: #9F8170;
+    background-color: #F2E8DA;
+    color: #382418;
     font-family: 'Inter Tight', sans-serif;
     font-weight: 500;
     line-height: 1.6;
@@ -61,23 +61,23 @@
   }
 
   html.median-mode, body.median-mode {
-    background-color: #ffffff !important;
-    color: #9F8170 !important;
+    background-color: #F2E8DA !important;
+    color: #382418 !important;
     color-scheme: light !important;
   }
 
   html.median-mode ::-webkit-scrollbar-track,
   body.median-mode ::-webkit-scrollbar-track {
-    background: #ffffff !important;
+    background: #F2E8DA !important;
   }
   html.median-mode ::-webkit-scrollbar-thumb,
   body.median-mode ::-webkit-scrollbar-thumb {
-    background: #9F8170 !important;
+    background: #382418 !important;
     border-radius: 9999px !important;
   }
   html.median-mode ::-webkit-scrollbar-thumb:hover,
   body.median-mode ::-webkit-scrollbar-thumb:hover {
-    background: #141414 !important;
+    background: #8EC5FF !important;
   }
 
   /* Custom subtle scrollbar */
@@ -86,24 +86,24 @@
     height: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #ffffff;
+    background: #F2E8DA;
   }
   ::-webkit-scrollbar-thumb {
-    background: #9F8170;
+    background: #382418;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #141414;
+    background: #8EC5FF;
   }
 }
 
 @layer components {
   /* Median Editorial Architectural Lines */
   .line-full {
-    background-color: #9F8170;
-    background-image: linear-gradient(to bottom, #ffffff 10%, #9F8170 50%, #ffffff 90%);
-    opacity: 0.2;
-    mix-blend-mode: luminosity;
+    background-color: #382418;
+    background-image: linear-gradient(to bottom, #F2E8DA 10%, #382418 50%, #F2E8DA 90%);
+    opacity: 0.16;
+    mix-blend-mode: multiply;
     width: 1px;
     height: 100%;
   }
@@ -131,15 +131,17 @@
     animation: fadeInModal 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
-  /* Scoped Haute Editorial Styles - Monolith LK (Strictly Oswald + Inter Tight) */
+  /* Scoped Haute Editorial Styles - Monolith LK Palette 1 (#382418 / #F2E8DA / #8EC5FF) */
   .median-root {
-    --color: #9F8170;
-    --black: #ffffff;
-    --black-2: #000000;
+    --color: #382418;
+    --accent-sky: #8EC5FF;
+    --cream: #F2E8DA;
+    --black: #F2E8DA;
+    --black-2: #382418;
     font-family: 'Inter Tight', sans-serif !important;
     font-weight: 500;
-    color: #9F8170;
-    background-color: #ffffff;
+    color: #382418;
+    background-color: #F2E8DA;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -162,8 +164,8 @@
   }
 
   .median-root ::selection {
-    background-color: #9F8170 !important;
-    color: #ffffff !important;
+    background-color: #8EC5FF !important;
+    color: #382418 !important;
   }
 
   /* MONO Floating Obsidian Companion — Pure 60fps GPU Animations */
@@ -189,10 +191,10 @@
 
   @keyframes monoSpotlightPulse {
     0%, 100% {
-      box-shadow: 0 0 0 2px rgba(159, 129, 112, 0.9), 0 0 24px rgba(159, 129, 112, 0.35);
+      box-shadow: 0 0 0 2px #8EC5FF, 0 0 26px rgba(142, 197, 255, 0.55);
     }
     50% {
-      box-shadow: 0 0 0 4px rgba(159, 129, 112, 0.55), 0 0 36px rgba(159, 129, 112, 0.5);
+      box-shadow: 0 0 0 4px rgba(142, 197, 255, 0.8), 0 0 38px rgba(142, 197, 255, 0.72);
     }
   }
 
@@ -208,7 +210,7 @@
 
   .mono-spotlight {
     animation: monoSpotlightPulse 2s ease-in-out infinite;
-    background: rgba(159, 129, 112, 0.04);
+    background: rgba(142, 197, 255, 0.12);
   }
 
   @media (prefers-reduced-motion: reduce) {

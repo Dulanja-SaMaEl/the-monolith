@@ -100,17 +100,17 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
 
   return (
     <div
-      className={`fixed inset-0 z-[9990] bg-median-taupe text-white flex flex-col justify-between p-6 sm:p-8 md:p-16 transition-transform duration-600 ease-[cubic-bezier(0.85,0,0.15,1)] will-change-transform select-none ${
+      className={`fixed inset-0 z-[9990] bg-[#382418] text-[#F2E8DA] flex flex-col justify-between p-6 sm:p-8 md:p-16 transition-transform duration-600 ease-[cubic-bezier(0.85,0,0.15,1)] will-change-transform select-none ${
         isExiting ? '-translate-y-full' : 'translate-y-0'
       }`}
       style={{ backfaceVisibility: 'hidden', transitionDuration: '600ms' }}
     >
       {/* Background Architectural Grid Lines */}
-      <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-16 overflow-hidden opacity-25">
+      <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-16 overflow-hidden opacity-20">
         {[...Array(9)].map((_, i) => (
           <div
             key={i}
-            className={`w-[1px] h-full bg-white/40 ${
+            className={`w-[1px] h-full bg-[#8EC5FF]/40 ${
               i % 2 === 0 ? 'opacity-80' : 'opacity-40'
             }`}
           />
@@ -118,17 +118,17 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
       </div>
 
       {/* Top Header */}
-      <div className="relative z-10 flex justify-between items-center text-xs tracking-widest font-semibold text-white/80">
+      <div className="relative z-10 flex justify-between items-center text-xs tracking-widest font-semibold text-[#F2E8DA]/80">
         <div className="flex items-center gap-3">
-          <span className="w-2 h-2 rounded-full bg-white animate-ping" />
-          <span>MONOLITH LK</span>
+          <span className="w-2 h-2 rounded-full bg-[#8EC5FF] animate-ping" />
+          <span>MONOLITH <span className="text-[#8EC5FF]">LK</span></span>
         </div>
-        <div className="hidden sm:block">HAUTE EDITORIAL ENGINEERING</div>
+        <div className="hidden sm:block text-[#8EC5FF]/90">HAUTE EDITORIAL ENGINEERING</div>
         <div>2024–2026 EDITION</div>
       </div>
 
       {/* Center Big Rolling Numbers */}
-      <div className="relative z-10 flex items-baseline justify-center font-oswald text-7xl sm:text-9xl md:text-[14rem] leading-none tracking-tight tabular-nums">
+      <div className="relative z-10 flex items-baseline justify-center font-oswald text-7xl sm:text-9xl md:text-[14rem] leading-none tracking-tight tabular-nums text-[#F2E8DA]">
         <div className="relative h-[1em] overflow-hidden inline-flex">
           <span>{d1}</span>
         </div>
@@ -138,19 +138,19 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
         <div className="relative h-[1em] overflow-hidden inline-flex">
           <span>{d3}</span>
         </div>
-        <span className="text-3xl sm:text-5xl md:text-7xl font-light ml-2 text-white/70">
+        <span className="text-3xl sm:text-5xl md:text-7xl font-light ml-2 text-[#8EC5FF]">
           %
         </span>
       </div>
 
       {/* Bottom Status Bar (Pure GPU scaleX bar instead of width layout reflow!) */}
-      <div className="relative z-10 flex flex-col sm:flex-row justify-between items-center text-xs tracking-wider text-white/80 gap-3 border-t border-white/20 pt-4">
+      <div className="relative z-10 flex flex-col sm:flex-row justify-between items-center text-xs tracking-wider text-[#F2E8DA]/80 gap-3 border-t border-[#8EC5FF]/25 pt-4">
         <div>
           <span>SOFTWARE ENGINEERING &amp; DIGITAL SYSTEMS</span>
         </div>
-        <div className="w-48 bg-white/20 h-1 rounded-full overflow-hidden">
+        <div className="w-48 bg-[#F2E8DA]/15 h-1 rounded-full overflow-hidden">
           <div
-            className="bg-white h-full w-full origin-left will-change-transform"
+            className="bg-[#8EC5FF] h-full w-full origin-left will-change-transform"
             style={{ transform: `scaleX(${percent / 100})` }}
           />
         </div>

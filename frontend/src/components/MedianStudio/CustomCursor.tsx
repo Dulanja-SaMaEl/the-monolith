@@ -95,7 +95,7 @@ export const CustomCursor: React.FC = () => {
       {/* Center pinpoint */}
       <div
         ref={dotRef}
-        className={`fixed top-0 left-0 w-2 h-2 rounded-full bg-median-taupe pointer-events-none transition-opacity duration-150 will-change-transform ${
+        className={`fixed top-0 left-0 w-2 h-2 rounded-full bg-[#382418] pointer-events-none transition-opacity duration-150 will-change-transform ${
           cursorType === 'work' ? 'opacity-0' : 'opacity-100'
         }`}
         style={{ transform: 'translate3d(-100px, -100px, 0) translate(-50%, -50%)' }}
@@ -107,15 +107,15 @@ export const CustomCursor: React.FC = () => {
         id="cursor-follower"
         className={`fixed top-0 left-0 pointer-events-none transition-[width,height,background-color,border-color,border-radius] duration-300 ease-out flex items-center justify-center select-none will-change-transform ${
           cursorType === 'work'
-            ? 'w-32 h-32 rounded-full bg-median-taupe text-white shadow-2xl scale-100'
+            ? 'w-32 h-32 rounded-full bg-[#382418] border-2 border-[#8EC5FF] text-[#F2E8DA] shadow-2xl scale-100'
             : cursorType === 'pointer'
-            ? 'w-12 h-12 rounded-full border border-median-taupe bg-median-taupe/10 scale-110'
-            : 'w-8 h-8 rounded-full border border-median-taupe/50 bg-transparent'
+            ? 'w-12 h-12 rounded-full border-2 border-[#8EC5FF] bg-[#8EC5FF]/20 scale-110'
+            : 'w-8 h-8 rounded-full border border-[#382418]/45 bg-[#8EC5FF]/10'
         }`}
         style={{ transform: 'translate3d(-100px, -100px, 0) translate(-50%, -50%)' }}
       >
         {cursorType === 'work' && (
-          <div className="text-center font-inter font-bold text-xs uppercase tracking-wider text-white leading-tight animate-fade-in">
+          <div className="text-center font-inter font-bold text-xs uppercase tracking-wider text-[#8EC5FF] leading-tight animate-fade-in">
             View
             <br />
             Project

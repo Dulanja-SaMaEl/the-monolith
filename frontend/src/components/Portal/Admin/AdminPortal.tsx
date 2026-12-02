@@ -273,17 +273,17 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({ navigate }) => {
   const currentMeta = TAB_META[activeTab];
 
   return (
-    <div className="min-h-screen md:h-screen md:overflow-hidden w-full max-w-full overflow-x-hidden bg-[#FAF8F5] text-black font-inter selection:bg-median-taupe selection:text-white flex flex-col md:flex-row">
+    <div className="min-h-screen md:h-screen md:overflow-hidden w-full max-w-full overflow-x-hidden bg-[#F2E8DA] text-black font-inter selection:bg-median-taupe selection:text-white flex flex-col md:flex-row">
       {/* ================= MINIMALIST GROUPED ADMIN SIDEBAR ================= */}
       <aside className="w-full md:w-64 md:h-screen bg-white border-b md:border-b-0 md:border-r border-median-taupe/20 p-4 sm:p-5 flex flex-col shrink-0">
         {/* Top Brand Header (Pinned) */}
         <div className="flex md:block items-center justify-between mb-3 md:mb-5 shrink-0">
           <button onClick={() => navigate('/')} className="flex items-center gap-2 focus:outline-none group">
-            <span className="w-4 h-4 bg-black flex items-center justify-center text-white text-[9px] font-bold">
+            <span className="w-4 h-4 bg-[#382418] flex items-center justify-center text-[#8EC5FF] text-[9px] font-bold rounded-[3px]">
               ■
             </span>
-            <span className="font-oswald text-xl font-bold tracking-[0.2em] text-black uppercase group-hover:text-median-taupe transition-colors">
-              MONOLITH<span className="text-median-taupe ml-1">LK</span>
+            <span className="font-oswald text-xl font-bold tracking-[0.2em] text-[#382418] uppercase transition-colors">
+              MONOLITH<span className="ml-1 px-1.5 py-0.5 rounded bg-[#8EC5FF] text-[#382418] text-base">LK</span>
             </span>
           </button>
           <div className="flex items-center gap-2 text-[10px] font-mono uppercase text-median-taupe/80 md:mt-1">
@@ -301,7 +301,7 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({ navigate }) => {
               className={`py-1.5 px-3 rounded-xl flex items-center gap-1.5 transition-all shrink-0 whitespace-nowrap ${
                 activeTab === tab.id
                   ? 'bg-black text-white font-bold shadow-sm'
-                  : 'text-median-taupe bg-[#FAF8F5] border border-median-taupe/20'
+                  : 'text-median-taupe bg-[#F2E8DA] border border-median-taupe/20'
               }`}
             >
               <span>{tab.label}</span>
@@ -333,7 +333,7 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({ navigate }) => {
                   className={`w-full py-2 px-3 rounded-xl flex items-center justify-between font-oswald text-[13px] uppercase tracking-wider transition-all ${
                     activeTab === tab.id
                       ? 'bg-black text-white font-bold shadow-sm'
-                      : 'text-median-taupe hover:text-black hover:bg-[#FAF8F5]'
+                      : 'text-median-taupe hover:text-black hover:bg-[#F2E8DA]'
                   }`}
                 >
                   <span>{tab.label}</span>
@@ -591,7 +591,7 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({ navigate }) => {
       {/* Shared Haute Editorial Voucher Preview Modal */}
       {selectedBillingDoc && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#FAF8F5] max-w-2xl w-full rounded-2xl border border-median-taupe/30 shadow-2xl p-5 sm:p-8 max-h-[90vh] overflow-y-auto animate-fade-in">
+          <div className="bg-[#F2E8DA] max-w-2xl w-full rounded-2xl border border-median-taupe/30 shadow-2xl p-5 sm:p-8 max-h-[90vh] overflow-y-auto animate-fade-in">
             <div className="flex justify-between items-start border-b border-median-taupe/20 pb-5 mb-5">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">

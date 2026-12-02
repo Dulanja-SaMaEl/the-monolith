@@ -65,7 +65,7 @@ export const AdminChangeRequestsPanel: React.FC<AdminChangeRequestsPanelProps> =
   };
 
   return (
-    <div className="rounded-xl bg-[#FAF8F5] border border-median-taupe/25 overflow-hidden text-xs font-mono">
+    <div className="rounded-xl bg-[#F2E8DA] border border-median-taupe/25 overflow-hidden text-xs font-mono">
       <button
         type="button"
         onClick={() => setExpanded((e) => !e)}
@@ -115,7 +115,7 @@ export const AdminChangeRequestsPanel: React.FC<AdminChangeRequestsPanelProps> =
                       </span>
                     )}
                     {cr.invoice_number && (
-                      <span className="px-2 py-0.5 rounded-full bg-[#FAF8F5] border border-median-taupe/25 text-black text-[9px] font-bold">
+                      <span className="px-2 py-0.5 rounded-full bg-[#F2E8DA] border border-median-taupe/25 text-black text-[9px] font-bold">
                         {cr.invoice_number}
                       </span>
                     )}
@@ -196,7 +196,7 @@ export const AdminChangeRequestsPanel: React.FC<AdminChangeRequestsPanelProps> =
               {quotingId === cr.id && (
                 <form
                   onSubmit={(e) => handleSendQuote(e, cr)}
-                  className="p-3.5 rounded-xl bg-[#FAF8F5] border border-black/15 space-y-3"
+                  className="p-3.5 rounded-xl bg-[#F2E8DA] border border-black/15 space-y-3"
                 >
                   <div className="flex flex-wrap items-center gap-2">
                     <button

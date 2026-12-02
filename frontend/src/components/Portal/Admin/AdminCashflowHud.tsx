@@ -216,7 +216,7 @@ export const AdminCashflowHud: React.FC<AdminCashflowHudProps> = ({
           </span>
         </div>
 
-        <div className="p-4 sm:p-5 rounded-2xl bg-[#FAF8F5] border border-median-taupe/25">
+        <div className="p-4 sm:p-5 rounded-2xl bg-[#F2E8DA] border border-median-taupe/25">
           <span className="text-[10px] font-mono uppercase tracking-widest text-median-taupe font-bold block mb-1">
             Expected This Month (Due)
           </span>
@@ -232,7 +232,7 @@ export const AdminCashflowHud: React.FC<AdminCashflowHudProps> = ({
           className={`p-4 sm:p-5 rounded-2xl border ${
             analytics.overdueReceivables > 0
               ? 'bg-red-50/80 border-red-200'
-              : 'bg-[#FAF8F5] border-median-taupe/20'
+              : 'bg-[#F2E8DA] border-median-taupe/20'
           }`}
         >
           <span
@@ -264,16 +264,16 @@ export const AdminCashflowHud: React.FC<AdminCashflowHudProps> = ({
       </div>
 
       {/* 6-Month Visual Cashflow Bar Chart */}
-      <div className="p-4 sm:p-6 rounded-2xl bg-[#FAF8F5] border border-median-taupe/15 space-y-4">
+      <div className="p-4 sm:p-6 rounded-2xl bg-[#F2E8DA] border border-median-taupe/15 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
           <span className="font-bold uppercase text-black">6-Month Cashflow Trajectory (LKR)</span>
           <div className="flex items-center gap-4 text-[10px] uppercase">
             <span className="inline-flex items-center gap-1.5 text-black">
-              <span className="w-2.5 h-2.5 rounded-sm bg-black inline-block" />
+              <span className="w-2.5 h-2.5 rounded-sm bg-[#382418] inline-block" />
               Collected
             </span>
             <span className="inline-flex items-center gap-1.5 text-median-taupe">
-              <span className="w-2.5 h-2.5 rounded-sm bg-median-taupe/45 border border-median-taupe inline-block" />
+              <span className="w-2.5 h-2.5 rounded-sm bg-[#8EC5FF] border border-[#382418]/40 inline-block" />
               Expected / Projected
             </span>
           </div>
@@ -296,7 +296,7 @@ export const AdminCashflowHud: React.FC<AdminCashflowHudProps> = ({
                   {m.expected > 0 && (
                     <div
                       title={`${m.label} Expected: LKR ${m.expected.toLocaleString()}`}
-                      className="w-full rounded-t-lg bg-median-taupe/35 border border-dashed border-median-taupe transition-all duration-700"
+                      className="w-full rounded-t-lg bg-[#8EC5FF] border border-dashed border-[#382418]/50 transition-all duration-700"
                       style={{ height: `${Math.max(8, expectedPct)}%` }}
                     />
                   )}
@@ -306,7 +306,7 @@ export const AdminCashflowHud: React.FC<AdminCashflowHudProps> = ({
                       title={`${m.label} Collected: LKR ${m.collected.toLocaleString()}`}
                       className={`w-full ${
                         m.expected > 0 ? 'rounded-b-lg' : 'rounded-lg'
-                      } bg-black group-hover:bg-median-taupe transition-all duration-700`}
+                      } bg-[#382418] group-hover:bg-[#8EC5FF] transition-all duration-700`}
                       style={{ height: `${Math.max(8, collectedPct)}%` }}
                     />
                   )}

@@ -243,7 +243,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-black font-inter selection:bg-median-taupe selection:text-white pb-24">
+    <div className="min-h-screen bg-[#F2E8DA] text-black font-inter selection:bg-median-taupe selection:text-white pb-24">
       {/* Admin Client Preview Bar (Only visible when an Admin previews a client's portal) */}
       {isAdminPreview && (
         <div className="bg-black text-white px-4 sm:px-6 md:px-12 py-2.5 border-b border-white/15">
@@ -295,11 +295,11 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                 onClick={() => navigate('/')}
                 className="flex items-center gap-2 group focus:outline-none"
               >
-                <span className="w-4 h-4 bg-black flex items-center justify-center text-white text-[9px] font-bold">
+                <span className="w-4 h-4 bg-[#382418] flex items-center justify-center text-[#8EC5FF] text-[9px] font-bold rounded-[3px]">
                   ■
                 </span>
-                <span className="font-oswald text-lg sm:text-xl font-bold tracking-[0.2em] text-black uppercase group-hover:text-median-taupe transition-colors">
-                  MONOLITH<span className="text-median-taupe ml-1">LK</span>
+                <span className="font-oswald text-lg sm:text-xl font-bold tracking-[0.2em] text-[#382418] uppercase transition-colors">
+                  MONOLITH<span className="ml-1 px-1.5 py-0.5 rounded bg-[#8EC5FF] text-[#382418] text-sm sm:text-base">LK</span>
                 </span>
               </button>
               <span className="text-median-taupe/40 font-mono text-sm">/</span>
@@ -709,7 +709,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                               href={proj.figma_url}
                               target="_blank"
                               rel="noreferrer"
-                              className="px-3.5 py-2 rounded-xl border border-median-taupe/40 bg-[#FAF8F5] text-black hover:border-black text-xs font-mono uppercase font-semibold transition-colors inline-flex items-center gap-1.5"
+                              className="px-3.5 py-2 rounded-xl border border-median-taupe/40 bg-[#F2E8DA] text-black hover:border-black text-xs font-mono uppercase font-semibold transition-colors inline-flex items-center gap-1.5"
                             >
                               <span>Figma Design Vault</span>
                               <span>↗</span>
@@ -720,7 +720,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                               href={proj.api_docs_url}
                               target="_blank"
                               rel="noreferrer"
-                              className="px-3.5 py-2 rounded-xl border border-median-taupe/40 bg-[#FAF8F5] text-black hover:border-black text-xs font-mono uppercase font-semibold transition-colors inline-flex items-center gap-1.5"
+                              className="px-3.5 py-2 rounded-xl border border-median-taupe/40 bg-[#F2E8DA] text-black hover:border-black text-xs font-mono uppercase font-semibold transition-colors inline-flex items-center gap-1.5"
                             >
                               <span>API &amp; Technical Docs</span>
                               <span>↗</span>
@@ -733,7 +733,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                       {(proj.domain_renewal_date || proj.server_expiry_date) && (
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
                           {proj.domain_renewal_date && (
-                            <div className="p-3.5 rounded-xl bg-[#FAF8F5] border border-median-taupe/20 flex flex-wrap items-center justify-between gap-2">
+                            <div className="p-3.5 rounded-xl bg-[#F2E8DA] border border-median-taupe/20 flex flex-wrap items-center justify-between gap-2">
                               <div>
                                 <span className="text-[10px] uppercase text-median-taupe block">Domain Renewal Date</span>
                                 <strong className="font-oswald text-base text-black">{proj.domain_renewal_date}</strong>
@@ -758,7 +758,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                             </div>
                           )}
                           {proj.server_expiry_date && (
-                            <div className="p-3.5 rounded-xl bg-[#FAF8F5] border border-median-taupe/20 flex flex-wrap items-center justify-between gap-2">
+                            <div className="p-3.5 rounded-xl bg-[#F2E8DA] border border-median-taupe/20 flex flex-wrap items-center justify-between gap-2">
                               <div>
                                 <span className="text-[10px] uppercase text-median-taupe block">Server / Cloud Expiry</span>
                                 <strong className="font-oswald text-base text-black">{proj.server_expiry_date}</strong>
@@ -824,7 +824,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                             return (
                               <div
                                 key={pl.id}
-                                className="p-4 rounded-xl bg-[#FAF8F5] border border-median-taupe/20 space-y-2 text-xs font-mono"
+                                className="p-4 rounded-xl bg-[#F2E8DA] border border-median-taupe/20 space-y-2 text-xs font-mono"
                               >
                                 <div className="flex flex-wrap items-center justify-between gap-1">
                                   <strong className="font-oswald text-sm uppercase text-black">{pl.package_name}</strong>
@@ -945,7 +945,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     value={newTitle}
                     onChange={(e) => setNewTitle(e.target.value)}
                     placeholder="e.g. Next-Gen Contactless Payments Bridge"
-                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                   />
                 </div>
 
@@ -957,7 +957,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     <select
                       value={newCategory}
                       onChange={(e) => setNewCategory(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                     >
                       <option>Custom Software Engineering</option>
                       <option>AI, Data, & Machine Learning</option>
@@ -975,7 +975,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     <select
                       value={newBudget}
                       onChange={(e) => setNewBudget(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                     >
                       <option>LKR 250,000 - 500,000</option>
                       <option>LKR 500,000 - 1,500,000</option>
@@ -994,7 +994,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     value={newTimeline}
                     onChange={(e) => setNewTimeline(e.target.value)}
                     placeholder="e.g. End of Q1 2027 or Mid-December"
-                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                   />
                 </div>
 
@@ -1008,7 +1008,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     value={newScope}
                     onChange={(e) => setNewScope(e.target.value)}
                     placeholder="Describe specific features, database transaction volumes, integrations (e.g. Stripe, Redis, Webhooks), and compliance requirements..."
-                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                   />
                 </div>
 
@@ -1080,7 +1080,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                   <select
                     value={meetType}
                     onChange={(e) => setMeetType(e.target.value as any)}
-                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                   >
                     <option>Discovery Call</option>
                     <option>Sprint Review</option>
@@ -1099,7 +1099,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                       required
                       value={meetDate}
                       onChange={(e) => setMeetDate(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                     />
                   </div>
 
@@ -1110,7 +1110,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     <select
                       value={meetTime}
                       onChange={(e) => setMeetTime(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                      className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                     >
                       <option value="10:00">10:00 AM (Morning Sync)</option>
                       <option value="11:30">11:30 AM (Sprint Review)</option>
@@ -1131,7 +1131,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     value={meetAgenda}
                     onChange={(e) => setMeetAgenda(e.target.value)}
                     placeholder="Specify the topics you wish to review during this session..."
-                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black"
+                    className="w-full px-4 py-3 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black"
                   />
                 </div>
 
@@ -1268,7 +1268,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                                 className={`px-2 py-0.5 rounded-full text-[9px] font-mono font-bold uppercase border ${
                                   doc.billing_scope === 'project_cover'
                                     ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                                    : 'bg-[#FAF8F5] text-median-taupe border-median-taupe/25'
+                                    : 'bg-[#F2E8DA] text-median-taupe border-median-taupe/25'
                                 }`}
                               >
                                 {doc.billing_scope === 'project_cover' ? 'Project Cover-Up' : 'Separate Charge'}
@@ -1407,7 +1407,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     value={revTitle}
                     onChange={(e) => setRevTitle(e.target.value)}
                     placeholder="e.g. Managing Director / Chief Technology Officer"
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black transition-colors"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black transition-colors"
                   />
                 </div>
 
@@ -1449,7 +1449,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                     value={revText}
                     onChange={(e) => setRevText(e.target.value)}
                     placeholder="Describe the speed, uptime, precision, and engineering quality Monolith LK delivered for your organization..."
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black transition-colors leading-relaxed"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black transition-colors leading-relaxed"
                   />
                 </div>
 
@@ -1566,7 +1566,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="Minimum 6 characters"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black transition-colors"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black transition-colors"
                 />
               </div>
 
@@ -1580,7 +1580,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
                   placeholder="Re-enter new password"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#FAF8F5] text-sm text-black focus:outline-none focus:border-black transition-colors"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black focus:outline-none focus:border-black transition-colors"
                 />
               </div>
 
@@ -1614,7 +1614,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({ navigate }) => {
       {/* Haute Editorial Invoice / Quotation Modal */}
       {selectedBillingDoc && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#FAF8F5] max-w-2xl w-full rounded-2xl border border-median-taupe/30 shadow-2xl p-5 sm:p-8 md:p-10 max-h-[90vh] overflow-y-auto">
+          <div className="bg-[#F2E8DA] max-w-2xl w-full rounded-2xl border border-median-taupe/30 shadow-2xl p-5 sm:p-8 md:p-10 max-h-[90vh] overflow-y-auto">
             <div className="flex justify-between items-start border-b border-median-taupe/20 pb-6 mb-6">
               <div>
                 <div className="flex items-center gap-2 mb-2">

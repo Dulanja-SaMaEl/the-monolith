@@ -55,7 +55,8 @@ export const buildReceiptFilename = (
 export const generateInvoiceHtml = (doc: BillingDocument): string => {
   const isInvoice = doc.type === 'invoice';
   const typeLabel = isInvoice ? 'INVOICE' : 'QUOTATION';
-  const accentColor = '#9F8170';
+  const accentColor = '#382418';
+  const skyColor = '#8EC5FF';
   const formattedDate = new Date(doc.created_at).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
@@ -80,7 +81,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
     }
     body {
       font-family: 'Inter Tight', sans-serif;
-      background-color: #FAF8F5;
+      background-color: #F2E8DA;
       color: #141414;
       padding: 40px 20px;
       line-height: 1.6;
@@ -149,8 +150,8 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       font-weight: 700;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: #ffffff;
-      background: ${accentColor};
+      color: #382418;
+      background: ${skyColor};
       padding: 4px 10px;
       border-radius: 4px;
       margin-bottom: 6px;
@@ -191,7 +192,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       margin-bottom: 36px;
     }
     .info-card {
-      background: #FAF8F5;
+      background: #F2E8DA;
       border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px;
       padding: 18px 20px;
@@ -234,7 +235,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       font-size: 11px;
       padding: 12px 16px;
       border-bottom: 2px solid rgba(159, 129, 112, 0.25);
-      background: #FAF8F5;
+      background: #F2E8DA;
     }
     thead th.text-right {
       text-align: right;
@@ -287,7 +288,7 @@ export const generateInvoiceHtml = (doc: BillingDocument): string => {
       color: ${accentColor};
     }
     .terms-box {
-      background: #FAF8F5;
+      background: #F2E8DA;
       border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px;
       padding: 18px;
@@ -596,7 +597,7 @@ export const generatePaymentReceiptHtml = (
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter Tight', sans-serif;
-      background: #FAF8F5;
+      background: #F2E8DA;
       color: #141414;
       padding: 36px 20px;
       line-height: 1.6;
@@ -648,7 +649,7 @@ export const generatePaymentReceiptHtml = (
       background: #ECFDF5; border: 1px solid #A7F3D0; padding: 3px 8px; border-radius: 4px;
     }
     .amount-banner {
-      background: #FAF8F5;
+      background: #F2E8DA;
       border: 1px solid rgba(159, 129, 112, 0.25);
       border-left: 4px solid #065F46;
       border-radius: 12px;
@@ -670,7 +671,7 @@ export const generatePaymentReceiptHtml = (
     .date-box strong { color: #000; font-family: 'Oswald', sans-serif; font-size: 16px; display: block; }
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
     .box {
-      background: #FAF8F5; border: 1px solid rgba(159, 129, 112, 0.2);
+      background: #F2E8DA; border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px; padding: 16px 18px;
     }
     .box-label {
@@ -692,7 +693,7 @@ export const generatePaymentReceiptHtml = (
     }
     .details-table td:last-child { color: #000; font-weight: 600; text-align: right; }
     .notes {
-      background: #FAF8F5; border: 1px solid rgba(159, 129, 112, 0.2);
+      background: #F2E8DA; border: 1px solid rgba(159, 129, 112, 0.2);
       border-radius: 10px; padding: 14px 18px; font-size: 11px; color: #4b5563; margin-bottom: 28px;
     }
     .sig-row {

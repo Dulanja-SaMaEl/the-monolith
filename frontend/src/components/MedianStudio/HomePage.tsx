@@ -84,48 +84,54 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
   };
 
   return (
-    <div className="relative overflow-hidden bg-white">
+    <div className="relative overflow-hidden bg-[#F2E8DA]">
       {/* Background Architectural Grid Lines */}
       <div className="absolute inset-0 pointer-events-none flex justify-between px-6 md:px-12 max-w-7xl mx-auto overflow-hidden opacity-10">
         {[...Array(6)].map((_, i) => (
-          <div key={i} className="w-[1px] h-full bg-median-taupe" />
+          <div key={i} className="w-[1px] h-full bg-[#382418]" />
         ))}
       </div>
 
       {/* ================= HERO SECTION ================= */}
       <section id="hero" className="relative min-h-[88svh] sm:min-h-[92vh] flex flex-col justify-center items-center text-center px-4 sm:px-6 pt-28 sm:pt-32 pb-16 sm:pb-20">
         <ScrollReveal variant="scale-up" duration={680} once className="relative max-w-5xl w-full mx-auto">
-          {/* Outer framing box with corner geometric markers */}
-          <div className="relative py-10 sm:py-14 md:py-20 px-4 sm:px-12 border border-median-taupe/20 rounded-2xl bg-white/95">
-            {/* 4 Corner Geometric Square Accents */}
-            <span className="absolute -top-2.5 -left-2.5 w-5 h-5 border-2 border-median-taupe bg-white shadow-sm" />
-            <span className="absolute -top-2.5 -right-2.5 w-5 h-5 border-2 border-median-taupe bg-white shadow-sm" />
-            <span className="absolute -bottom-2.5 -left-2.5 w-5 h-5 border-2 border-median-taupe bg-white shadow-sm" />
-            <span className="absolute -bottom-2.5 -right-2.5 w-5 h-5 border-2 border-median-taupe bg-white shadow-sm" />
+          {/* Outer framing box with Sky Ice Blue corner geometric markers */}
+          <div className="relative py-10 sm:py-14 md:py-20 px-4 sm:px-12 border border-[#382418]/18 rounded-2xl bg-[#FFFDF9]/92 shadow-[0_24px_60px_rgba(56,36,24,0.07)]">
+            {/* 4 Corner Geometric Square Accents in Sky Ice Blue (#8EC5FF) */}
+            <span className="absolute -top-2.5 -left-2.5 w-5 h-5 border-2 border-[#382418] bg-[#8EC5FF] shadow-sm" />
+            <span className="absolute -top-2.5 -right-2.5 w-5 h-5 border-2 border-[#382418] bg-[#8EC5FF] shadow-sm" />
+            <span className="absolute -bottom-2.5 -left-2.5 w-5 h-5 border-2 border-[#382418] bg-[#8EC5FF] shadow-sm" />
+            <span className="absolute -bottom-2.5 -right-2.5 w-5 h-5 border-2 border-[#382418] bg-[#8EC5FF] shadow-sm" />
+
+            {/* Subtle Sky Ice Blue Top Pill */}
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#8EC5FF]/35 border border-[#382418]/15 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#382418] mb-6">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#382418]" />
+              <span>Monolith LK · Software &amp; Digital Architecture</span>
+            </div>
 
             {/* Massive Typographic Headline with Split-Mask Line Revelations */}
-            <h1 className="font-oswald text-[2.75rem] sm:text-7xl md:text-9xl font-bold uppercase tracking-tight text-black leading-[0.92] select-none">
+            <h1 className="font-oswald text-[2.75rem] sm:text-7xl md:text-9xl font-bold uppercase tracking-tight text-[#382418] leading-[0.92] select-none">
               <ScrollReveal variant="split-mask" delay={80} duration={700} once>
-                <span className="block hover:text-median-taupe transition-colors duration-300">The digital</span>
+                <span className="block hover:text-[#6B4F3F] transition-colors duration-300">The digital</span>
               </ScrollReveal>
               <ScrollReveal variant="split-mask" delay={170} duration={700} once>
-                <span className="block hover:text-median-taupe transition-colors duration-300">innovation</span>
+                <span className="inline-block px-3 sm:px-5 rounded-xl bg-[#8EC5FF]/45 text-[#382418] my-1 transition-colors duration-300">innovation</span>
               </ScrollReveal>
               <ScrollReveal variant="split-mask" delay={260} duration={700} once>
-                <span className="block hover:text-median-taupe transition-colors duration-300">studio</span>
+                <span className="block hover:text-[#6B4F3F] transition-colors duration-300">studio</span>
               </ScrollReveal>
             </h1>
 
-            {/* Action Button with spring scale */}
+            {/* Action Button with Espresso -> Sky Ice Blue hover */}
             <ScrollReveal variant="counter-pop" delay={360} duration={700} once>
               <div className="mt-12 flex justify-center">
                 <button
                   onClick={scrollToServices}
                   data-cursor="pointer"
-                  className="group flex items-center gap-4 px-8 py-4 rounded-full bg-median-taupe hover:bg-black text-white text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-md hover:shadow-xl"
+                  className="group flex items-center gap-4 px-8 py-4 rounded-full bg-[#382418] hover:bg-[#8EC5FF] text-[#F2E8DA] hover:text-[#382418] border border-[#382418] text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-md hover:shadow-xl"
                 >
                   <span>Discover Services</span>
-                  <span className="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center text-sm font-bold group-hover:translate-y-1 transition-transform">
+                  <span className="w-6 h-6 rounded-full bg-[#8EC5FF]/25 group-hover:bg-[#382418]/15 flex items-center justify-center text-sm font-bold group-hover:translate-y-1 transition-transform">
                     ↓
                   </span>
                 </button>
@@ -727,7 +733,7 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
                       duration={950}
                       className="h-full"
                     >
-                      <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/20 bg-[#FAF8F5] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-median-taupe hover:-translate-y-1 transition-all duration-500 h-full group">
+                      <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/20 bg-[#F2E8DA] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-median-taupe hover:-translate-y-1 transition-all duration-500 h-full group">
                         <div>
                           <ScrollReveal variant="badge-drop" delay={colDelay + 120} duration={750}>
                             <div className="flex items-center justify-between mb-4">
@@ -776,7 +782,7 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
                     duration={800}
                     className="h-full"
                   >
-                    <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/15 bg-[#FAF8F5]/60 animate-pulse h-64 flex flex-col justify-between">
+                    <div className="p-6 sm:p-8 rounded-2xl border border-median-taupe/15 bg-[#F2E8DA]/60 animate-pulse h-64 flex flex-col justify-between">
                       <div className="space-y-4">
                         <div className="flex justify-between items-center">
                           <div className="h-3 w-20 bg-median-taupe/20 rounded-full" />
