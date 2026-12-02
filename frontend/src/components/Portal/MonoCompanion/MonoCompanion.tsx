@@ -486,7 +486,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
                 setTargetRect(null);
                 setMood('idle');
               }}
-              className="w-6 h-6 rounded-full hover:bg-[#F2E8DA] text-median-taupe hover:text-black flex items-center justify-center text-sm"
+              className="w-6 h-6 rounded-full hover:bg-[#F7F5EF] text-median-taupe hover:text-black flex items-center justify-center text-sm"
               title="Close guide (Esc)"
             >
               ×
@@ -561,15 +561,15 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
           {/* Editorial Top Header */}
           <div className="px-4 py-3 bg-black text-white flex items-center justify-between gap-2 shrink-0">
             <div className="flex items-center gap-2.5 min-w-0">
-              <span className="w-6 h-6 rounded-md bg-white/10 border border-[#8EC5FF]/70 flex items-center justify-center gap-1 shrink-0">
-                <span className="w-1 h-2 rounded-full bg-[#8EC5FF]" />
-                <span className="w-1 h-2 rounded-full bg-[#8EC5FF]" />
+              <span className="w-6 h-6 rounded-md bg-white/10 border border-[#9CAF88]/70 flex items-center justify-center gap-1 shrink-0">
+                <span className="w-1 h-2 rounded-full bg-[#9CAF88]" />
+                <span className="w-1 h-2 rounded-full bg-[#9CAF88]" />
               </span>
               <div className="min-w-0">
-                <div className="font-oswald text-sm font-bold uppercase tracking-wider leading-none text-[#F2E8DA]">
+                <div className="font-oswald text-sm font-bold uppercase tracking-wider leading-none text-[#F7F5EF]">
                   MONO · {role === 'admin' ? 'Executive Copilot' : 'Client Concierge'}
                 </div>
-                <span className="text-[9px] text-[#8EC5FF] uppercase tracking-widest block mt-0.5">
+                <span className="text-[9px] text-[#9CAF88] uppercase tracking-widest block mt-0.5">
                   Spatial Guide &amp; Live Suggestions
                 </span>
               </div>
@@ -596,7 +596,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
           </div>
 
           {/* Mode Switcher Tabs: Smart Radar vs Ask MONO */}
-          <div className="px-3 pt-2.5 pb-2 bg-[#F2E8DA] border-b border-median-taupe/15 flex items-center justify-between gap-2 shrink-0">
+          <div className="px-3 pt-2.5 pb-2 bg-[#F7F5EF] border-b border-median-taupe/15 flex items-center justify-between gap-2 shrink-0">
             <div className="flex items-center gap-1 bg-white p-1 rounded-xl border border-median-taupe/20">
               <button
                 type="button"
@@ -622,7 +622,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
               <button
                 type="button"
                 onClick={() => startFlight(suggestions.map((s) => s.stop), 0)}
-                className="px-2.5 py-1.5 rounded-xl bg-[#8EC5FF] text-[#382418] hover:bg-[#382418] hover:text-[#F2E8DA] text-[10px] font-bold uppercase transition-colors whitespace-nowrap"
+                className="px-2.5 py-1.5 rounded-xl bg-[#E8412C] text-[#F7F5EF] hover:bg-[#1C2419] text-[10px] font-bold uppercase transition-colors whitespace-nowrap"
               >
                 ✦ Fly Tour
               </button>
@@ -631,7 +631,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
 
           {/* TAB 1: PROACTIVE RADAR (Live Suggestions — Click any card to make MONO fly there!) */}
           {hubTab === 'radar' && (
-            <div className="p-3.5 overflow-y-auto space-y-2.5 flex-1 bg-[#F2E8DA]/60">
+            <div className="p-3.5 overflow-y-auto space-y-2.5 flex-1 bg-[#F7F5EF]/60">
               <p className="text-[11px] text-median-taupe leading-snug">
                 Tap any card — MONO will <strong className="text-black">fly right to that button</strong> and spotlight what to do next.
               </p>
@@ -650,7 +650,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
                           ? 'bg-amber-50 text-amber-900 border-amber-300'
                           : card.category === 'Update Idea'
                           ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                          : 'bg-[#F2E8DA] text-median-taupe border-median-taupe/30'
+                          : 'bg-[#F7F5EF] text-median-taupe border-median-taupe/30'
                       }`}
                     >
                       {card.category}
@@ -670,7 +670,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
 
           {/* TAB 2: INTERACTIVE ASK MONO (AI Q&A + Live Flight Stops) */}
           {hubTab === 'ask' && (
-            <div className="p-3.5 overflow-y-auto space-y-3 flex-1 bg-[#F2E8DA]/60">
+            <div className="p-3.5 overflow-y-auto space-y-3 flex-1 bg-[#F7F5EF]/60">
               {messages.length === 0 ? (
                 <div className="p-3.5 rounded-xl bg-white border border-median-taupe/20 space-y-2">
                   <div className="font-oswald text-sm font-bold uppercase text-black">
@@ -756,7 +756,7 @@ export const MonoCompanion: React.FC<MonoCompanionProps> = ({
                   ? 'Ask MONO: What to do next? Pitch ideas?'
                   : 'Ask MONO: Balance? Where to click?'
               }
-              className="flex-1 min-w-0 px-3 py-2 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-xs text-black placeholder:text-median-taupe/70 focus:outline-none focus:border-black"
+              className="flex-1 min-w-0 px-3 py-2 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-xs text-black placeholder:text-median-taupe/70 focus:outline-none focus:border-black"
             />
             <button
               type="submit"

@@ -72,8 +72,8 @@ export const StyleGuidePage: React.FC<StyleGuidePageProps> = ({ navigate }) => {
             },
             {
               name: 'Subtle Cream Tint',
-              hex: '#F2E8DA',
-              bg: 'bg-[#F2E8DA]',
+              hex: '#F7F5EF',
+              bg: 'bg-[#F7F5EF]',
               text: 'text-black',
               border: 'border border-median-taupe/30',
               role: 'Secondary Card Surfaces',

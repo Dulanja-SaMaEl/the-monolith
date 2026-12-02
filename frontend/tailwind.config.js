@@ -16,20 +16,20 @@ export default {
         oswald: ['Oswald', 'sans-serif'],
       },
       colors: {
-        // Palette 1 Trial: Deep Espresso (#382418), Warm Cream Linen (#F2E8DA), Sky Ice Blue (#8EC5FF)
-        black: '#382418',
+        // Palette 2 Trial: Muted Sage (#9CAF88), Warm Alabaster (#F7F5EF), Swiss Vermilion (#E8412C)
+        black: '#1C2419',
         median: {
-          taupe: '#6B4F3F',
-          'taupe-light': '#8EC5FF',
-          'taupe-dark': '#382418',
-          sky: '#8EC5FF',
-          espresso: '#382418',
-          cream: '#F2E8DA',
-          dark: '#382418',
-          black: '#382418',
-          white: '#FFFDF9',
-          line: 'rgba(56, 36, 24, 0.2)',
-          'line-dark': 'rgba(56, 36, 24, 0.14)',
+          taupe: '#5A6E4D',
+          'taupe-light': '#9CAF88',
+          'taupe-dark': '#1C2419',
+          sage: '#9CAF88',
+          vermilion: '#E8412C',
+          cream: '#F7F5EF',
+          dark: '#1C2419',
+          black: '#1C2419',
+          white: '#FFFFFF',
+          line: 'rgba(156, 175, 136, 0.35)',
+          'line-dark': 'rgba(28, 36, 25, 0.14)',
         },
       },
       boxShadow: {

@@ -173,7 +173,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
               type="date"
               value={taskDate}
               onChange={(e) => setTaskDate(e.target.value)}
-              className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F2E8DA] text-black font-bold"
+              className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black font-bold"
             />
             <button
               type="button"
@@ -190,7 +190,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
               Next →
             </button>
 
-            <div className="flex items-center gap-1 bg-[#F2E8DA] p-1 rounded-xl border border-median-taupe/20 ml-0 sm:ml-2">
+            <div className="flex items-center gap-1 bg-[#F7F5EF] p-1 rounded-xl border border-median-taupe/20 ml-0 sm:ml-2">
               {['All', 'Dulanja', 'Remashi'].map((person) => (
                 <button
                   key={person}
@@ -253,7 +253,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="e.g. Deploy Menu Pvt Ltd production update"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 />
               </div>
               <div>
@@ -261,7 +261,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                 <select
                   value={assignee}
                   onChange={(e) => setAssignee(e.target.value)}
-                  className="w-full px-3 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 >
                   <option value="Dulanja Abeysinghe">Dulanja Abeysinghe</option>
                   <option value="Remashi Diyana">Remashi Diyana</option>
@@ -273,7 +273,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                 <select
                   value={priority}
                   onChange={(e) => setPriority(e.target.value as any)}
-                  className="w-full px-3 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 >
                   <option value="normal">Normal</option>
                   <option value="high">High</option>
@@ -286,7 +286,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="px-3 py-2 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                className="px-3 py-2 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
               >
                 <option>Architecture</option>
                 <option>UI/UX Design</option>
@@ -299,7 +299,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder="Optional notes..."
-                className="sm:col-span-2 px-3 py-2 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                className="sm:col-span-2 px-3 py-2 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
               />
             </div>
 
@@ -341,7 +341,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                       />
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5 mb-0.5 text-[10px] font-mono">
-                          <span className="px-2 py-0.5 rounded-full bg-[#F2E8DA] border border-median-taupe/25 text-black font-semibold">
+                          <span className="px-2 py-0.5 rounded-full bg-[#F7F5EF] border border-median-taupe/25 text-black font-semibold">
                             {t.assignee}
                           </span>
                           <span className="text-median-taupe uppercase">{t.category}</span>
@@ -398,12 +398,12 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                         required
                         value={editingTask.title}
                         onChange={(e) => setEditingTask({ ...editingTask, title: e.target.value })}
-                        className="sm:col-span-2 px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F2E8DA] text-black"
+                        className="sm:col-span-2 px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
                       />
                       <select
                         value={editingTask.assignee}
                         onChange={(e) => setEditingTask({ ...editingTask, assignee: e.target.value })}
-                        className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F2E8DA] text-black"
+                        className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
                       >
                         <option value="Dulanja Abeysinghe">Dulanja Abeysinghe</option>
                         <option value="Remashi Diyana">Remashi Diyana</option>
@@ -412,7 +412,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                       <select
                         value={editingTask.priority}
                         onChange={(e) => setEditingTask({ ...editingTask, priority: e.target.value as any })}
-                        className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F2E8DA] text-black"
+                        className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
                       >
                         <option value="normal">Normal</option>
                         <option value="high">High</option>
@@ -422,7 +422,7 @@ export const AdminTasksView: React.FC<AdminTasksViewProps> = ({
                         type="date"
                         value={editingTask.task_date}
                         onChange={(e) => setEditingTask({ ...editingTask, task_date: e.target.value })}
-                        className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F2E8DA] text-black"
+                        className="px-3 py-1.5 rounded-lg border border-median-taupe/30 bg-[#F7F5EF] text-black"
                       />
                       <div className="flex justify-end gap-1.5">
                         <button

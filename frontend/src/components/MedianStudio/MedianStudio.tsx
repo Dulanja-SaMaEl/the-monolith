@@ -142,7 +142,7 @@ const MedianStudioContent: React.FC<MedianStudioProps> = () => {
   };
 
   return (
-    <div className="median-root min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-[#F2E8DA] text-[#382418] font-inter selection:bg-[#8EC5FF] selection:text-[#382418] relative">
+    <div className="median-root min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-[#F7F5EF] text-[#1C2419] font-inter selection:bg-[#E8412C] selection:text-[#F7F5EF] relative">
       {/* Preloader on initial load */}
       <Preloader />
 

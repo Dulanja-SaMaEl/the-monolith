@@ -35,7 +35,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
           particleCount: 120,
           spread: 70,
           origin: { y: 0.6 },
-          colors: ['#9F8170', '#141414', '#F2E8DA', '#d4af37'],
+          colors: ['#9F8170', '#141414', '#F7F5EF', '#d4af37'],
         });
       } catch (err) {
         // Fallback if canvas-confetti is not loaded

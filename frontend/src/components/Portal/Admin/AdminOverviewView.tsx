@@ -154,7 +154,7 @@ export const AdminOverviewView: React.FC<AdminOverviewViewProps> = ({
             </div>
 
             {projects.length === 0 ? (
-              <div className="p-6 rounded-xl bg-[#F2E8DA] text-center text-xs font-mono text-median-taupe">
+              <div className="p-6 rounded-xl bg-[#F7F5EF] text-center text-xs font-mono text-median-taupe">
                 No active projects yet.
               </div>
             ) : (
@@ -162,7 +162,7 @@ export const AdminOverviewView: React.FC<AdminOverviewViewProps> = ({
                 {projects.slice(0, 4).map((p) => (
                   <div
                     key={p.id}
-                    className="p-3.5 rounded-xl bg-[#F2E8DA] border border-median-taupe/15 space-y-2"
+                    className="p-3.5 rounded-xl bg-[#F7F5EF] border border-median-taupe/15 space-y-2"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
                       <div className="min-w-0">
@@ -216,7 +216,7 @@ export const AdminOverviewView: React.FC<AdminOverviewViewProps> = ({
                 {openTasks.slice(0, 5).map((t) => (
                   <div
                     key={t.id}
-                    className="p-3 rounded-xl bg-[#F2E8DA] border border-median-taupe/15 flex items-center gap-3 hover:border-median-taupe/40 transition-colors"
+                    className="p-3 rounded-xl bg-[#F7F5EF] border border-median-taupe/15 flex items-center gap-3 hover:border-median-taupe/40 transition-colors"
                   >
                     <button
                       type="button"

@@ -154,7 +154,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                 setStageFilter(e.target.value);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-xl border border-median-taupe/25 bg-[#F2E8DA] text-xs font-mono text-black"
+              className="px-3 py-2 rounded-xl border border-median-taupe/25 bg-[#F7F5EF] text-xs font-mono text-black"
             >
               <option value="all">All Stages</option>
               <option value="discovery">Discovery</option>
@@ -189,7 +189,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                   required
                   value={clientId}
                   onChange={(e) => setClientId(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 >
                   <option value="">-- Select Customer --</option>
                   {clients.map((c) => (
@@ -207,7 +207,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="e.g. Enterprise POS & Web Platform"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 />
               </div>
               <div>
@@ -217,7 +217,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                   value={code}
                   onChange={(e) => setCode(e.target.value)}
                   placeholder="PRJ-MENU-01"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 />
               </div>
             </div>
@@ -228,7 +228,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                 <select
                   value={category}
                   onChange={(e) => setCategory(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 >
                   <option>Custom Software Engineering</option>
                   <option>AI, Data, &amp; Machine Learning</option>
@@ -243,7 +243,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                   type="date"
                   value={targetDate}
                   onChange={(e) => setTargetDate(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 />
               </div>
               <div>
@@ -253,7 +253,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                   value={summary}
                   onChange={(e) => setSummary(e.target.value)}
                   placeholder="Brief technical scope..."
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F2E8DA] text-sm text-black"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-median-taupe/30 bg-[#F7F5EF] text-sm text-black"
                 />
               </div>
             </div>
@@ -339,7 +339,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                 {editingProject?.id === proj.id && (
                   <form
                     onSubmit={handleSaveEdit}
-                    className="p-4 sm:p-5 rounded-xl bg-[#F2E8DA] border border-median-taupe/25 space-y-3 text-xs font-mono"
+                    className="p-4 sm:p-5 rounded-xl bg-[#F7F5EF] border border-median-taupe/25 space-y-3 text-xs font-mono"
                   >
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                       <input
@@ -481,7 +481,7 @@ export const AdminProjectsView: React.FC<AdminProjectsViewProps> = ({
                 )}
 
                 {/* Progress Bar & Controls */}
-                <div className="p-4 rounded-xl bg-[#F2E8DA] border border-median-taupe/15 space-y-3">
+                <div className="p-4 rounded-xl bg-[#F7F5EF] border border-median-taupe/15 space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
                     <span className="font-semibold text-black">Progress: {proj.progress_percentage}%</span>
                     <div className="flex flex-wrap items-center gap-1.5">
